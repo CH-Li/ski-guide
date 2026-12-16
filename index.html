@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-bpD/PWnX7kGjGT9/F6R7gcEMLRW90bcg1Ev/cVCYKbg='; script-src 'sha256-ZUbnH56oL2bLBpqXIP5h/3UzhY+4Hf9oUxokFosDPKg='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-+Y3e52qKGDaEAfvbfurVXip1b+az9GvflGpBngP6iT0='; script-src 'sha256-0HoDYtTgM/F3uS9B7UV1JE4uenMGwUVuNfIogobguec='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
@@ -241,6 +241,32 @@ input{padding:5px}
 section[id]{padding-top:8px}
 details{break-inside:avoid}
 }
+.nearby small,.nearby td a[href*="google.com"]{display:block;font-size:.85rem;font-weight:450;margin-top:5px}
+.nearby td a[href*="google.com"]{width:fit-content}
+.nearby td b{color:var(--teal);white-space:nowrap}
+.nearby tr>:nth-child(6){background:#edfaf6}
+.nearby thead th:nth-child(6){background:#d4ede7}
+.nearby :is(td,th){font-size:.92rem;vertical-align:top}
+@media screen and (min-width:961px){
+.nearby :is(th,td):nth-child(1){width:13%}
+.nearby :is(th,td):nth-child(2){width:7%}
+.nearby :is(th,td):nth-child(3){width:8%}
+.nearby :is(th,td):nth-child(4){width:11.5%}
+.nearby :is(th,td):nth-child(5){width:16%}
+.nearby :is(th,td):nth-child(6){width:23%}
+}
+@media screen and (max-width:960px){
+.nearby td:nth-child(n+5){grid-column:1/-1;display:block}
+.nearby td:nth-child(n+5):before{content:attr(data-label);display:block;color:#30566a;font-size:.83rem;font-weight:700}
+.nearby td:nth-child(6){margin:4px 0;padding:10px 12px;border-left:3px solid #08756a}
+.nearby td:nth-child(7){padding-bottom:5px}
+.nearby small{display:inline;margin-left:9px}
+.nearby th{font-size:1.08rem}
+}
+@media print{.nearby td a[href*="google.com"]{display:none}.nearby :is(th,td){font-size:8.5pt}.nearby small{font-size:8pt}}
+
+.nearby .duration{display:block;color:#075f59;font-size:.96rem;line-height:1.4;margin-bottom:4px}
+
 </style>
 </head>
 <body id="top">
@@ -274,14 +300,14 @@ details{break-inside:avoid}
 <div class="flag">日本滑雪指南　2026 / 27</div>
 <h1>志賀高原 <i>×</i> 上越國際</h1>
 <p>從羽田或名古屋包車，雪天幾點到飯店？<br>比較雪道和交通，再選日期查連續七晚的夜滑。</p>
-<nav aria-label="章節"><a href="#size">雪場規模</a><a href="#night">七晚夜滑</a><a href="#ride">機場包車</a><a href="#price">雪票比較</a><a href="#other">湯澤周邊</a></nav>
+<nav aria-label="章節"><a href="#size">雪場規模</a><a href="#night">七晚夜滑</a><a href="#ride">機場包車</a><a href="#price">雪票比較</a><a href="#other">飯店換場</a></nav>
 </div></header><main>
 <section class="split" aria-label="住宿比較">
 <article class="choice"><h2>每晚都想滑，住上越國際</h2>
-<p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>。羽田包車遇持續降雪，預留  <a href="#ride">4 小時 15 分至 5 小時 15 分</a>。12/19–3/22 預定每天 17:00–21:00 開放長峰與飯店前兩處夜滑。</p>
-<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。想每天換雪場，可以改住<a href="#other">越後湯澤站附近</a>。</p></article>
+<p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>。羽田包車遇持續降雪，預留  <a href="#ride">4 小時 30 分至 5 小時 30 分</a>。12/19–3/22 預定每天 17:00–21:00 開放長峰與飯店前兩處夜滑。</p>
+<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。想每天換雪場，可以改住越後湯澤站附近，或查<a href="#other">飯店出發的 9 場交通</a>。</p></article>
 <article class="choice"><h2>白天想跨區，住一之瀨</h2>
-<p>長野縣志賀高原，一之瀨三場合計 <em>8 條雪道、7 座纜車</em>。羽田包車遇持續降雪，預留  <a href="#ride">6 小時 15 分至 7 小時 15 分</a>。買全山券可玩 18 個雪場，部分區域需搭接駁車。</p>
+<p>長野縣志賀高原，一之瀨三場合計 <em>8 條雪道、7 座纜車</em>。羽田包車遇持續降雪，預留  <a href="#ride">6 小時 30 分至 7 小時 30 分</a>。買全山券可玩 18 個雪場，部分區域需搭接駁車。</p>
 <p>一之瀨家庭一般週三至週六夜滑，另購 ¥3,000。想連滑七晚，可選 <a href="#night">12/24–1/2 的跨年檔期</a>。</p></article>
 </section>
 <aside class="notice"><b>12/16 開季提醒</b>　上越國際因少雪至 12/18 暫不開放，12/19 起視降雪決定。一之瀨家庭自 12/10 暫停營運，尚未公布恢復日期。石打丸山也暫緩原訂 12/18 的滑雪開放。下方列的是預定班表，出發前請查 <a href="https://jkokusai.co.jp/ski/gelande/">上越國際雪況</a>、<a href="https://ishiuchi.or.jp/winter/access/">石打丸山公告</a>、<a href="https://www.shigakogen.gr.jp/ski-info-jpn.html">志賀開放狀況</a>。</aside>
@@ -299,7 +325,7 @@ details{break-inside:avoid}
 </tbody></table></div>
 <p class="note">* 三場高低差為海拔範圍，單趟能滑的落差依路線而定。難度欄為各場公布的比例。上越國際有雙人 13 座、三人 3 座、四人 3 座纜車。設施數不代表當天全開。</p>
 <div class="stats"><div><b>13 場</b><a href="https://shigakogen.co.jp/snow-slope/">志賀中央區</a></div><div><b>18 場</b><a href="https://shigakogen-ski.or.jp/ticket/">志賀全山</a></div><div><b>45 座</b>全山纜車與吊艙</div><div><b>約 80 km</b><a href="https://shigakogen-ski.or.jp/winter/e-book/2026-jp/index.html#6">全山雪道總長</a></div></div>
-<p><a href="https://shigakogen.co.jp/course/">志賀全山</a>分中央、燒額山、奧志賀、熊之湯、橫手山與澀峠等五區。由 Giant 的 1,325 m 至橫手山 2,307 m，跨區高度差約 982 m。官方全山圖列雪場面積 400 公頃，<a href="https://niigata-kankou.or.jp/ski/detail_10698.html">新潟縣觀光資料</a>列上越國際總面積 1,000 公頃。兩者的統計範圍不同，不能按面積倍數推算可滑範圍。</p>
+<p><a href="https://shigakogen.co.jp/course/">志賀全山</a>分中央、燒額山、奧志賀、熊之湯、橫手山與澀峠等五區。<a href="https://shigakogen-ski.or.jp/winter/e-book/2026-jp/index.html#6">全山圖</a>以 Giant 1,325 m 和橫手山 2,307 m 計算，跨區高度差 982 m。中央區的 <a href="https://shigakogen.co.jp/snow-slope/giant-ski/">Giant 單場資料</a>把最低點列為 1,330 m，兩份資料相差 5 m。官方全山圖列雪場面積 400 公頃，<a href="https://niigata-kankou.or.jp/ski/detail_10698.html">新潟縣觀光資料</a>列上越國際總面積 1,000 公頃。兩者的統計範圍不同，不能按面積倍數推算可滑範圍。</p>
 <div class="split guides">
 <article><h3>一之瀨的 8 條雪道怎麼選？</h3>
 <p><strong>家庭</strong>　初學從正面坡緩段或天狗林間道開始。天狗長 3.2 km，平均 10°、最大 13°。有經驗可選全景道或最陡 30° 的 Perfector。</p>
@@ -347,7 +373,7 @@ details{break-inside:avoid}
 <p id="result" aria-live="polite"></p>
 </div>
 <div class="gridbox">
-<table class="week" aria-label="十座雪場一般週的夜滑時段"><thead><tr><th scope="col">雪場</th><th scope="col">一</th><th scope="col">二</th><th scope="col">三</th><th scope="col">四</th><th scope="col">五</th><th scope="col">六</th><th scope="col">日</th><th scope="col">夜滑時段</th></tr></thead>
+<table class="week" aria-label="十一座雪場一般週的夜滑時段"><thead><tr><th scope="col">雪場</th><th scope="col">一</th><th scope="col">二</th><th scope="col">三</th><th scope="col">四</th><th scope="col">五</th><th scope="col">六</th><th scope="col">日</th><th scope="col">夜滑時段</th></tr></thead>
 <tbody><tr data-id="jk" data-week="1111111"><th scope="row"><a href="https://jkokusai.co.jp/ski/gelande_course/nighter/">上越國際</a><small>17:00–21:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>17:00–21:00</td></tr>
 <tr data-id="ish" data-week="1111111"><th scope="row"><a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打丸山</a><small>16:00–20:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>16:00–20:00</td></tr>
 <tr data-id="iwa" data-week="1111111"><th scope="row"><a href="https://iwa-ppara.com/faq/">岩原</a><small>17:00–19:00<br>指定日到 20:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>17:00–19:00<br>指定日到 20:00</td></tr>
@@ -358,6 +384,7 @@ details{break-inside:avoid}
 <tr data-id="sun" data-week="0000000"><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/sunvalley-ski/">Sun Valley</a><small>19:00–20:30</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td>19:00–20:30</td></tr>
 <tr data-id="kan" data-week="0000110"><th scope="row"><a href="https://www.kandatsu.com/price/">神立</a><small>18:00–翌日 02:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td aria-label="未排夜滑">–</td><td>18:00–翌日 02:00</td></tr>
 <tr data-id="mai" data-week="0000011"><th scope="row"><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a><small>15:30–19:00<br>週六、1/10 到 20:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>15:30–19:00<br>週六、1/10 到 20:00</td></tr>
+<tr data-id="naeba" data-week="1111111"><th scope="row"><a href="https://www.princehotels.co.jp/file.jsp?id=205769">苗場</a><small>約 17:00–20:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>約 17:00–20:00</td></tr>
 </tbody></table></div>
 <p class="note">✓ 預定夜滑　– 未排夜滑。一般週以 2027 年 1 月中至 2 月 27 日的非假日週為例，未計假日前夕及臨時加開。時間均為日本時間，凌晨結束歸在開滑日。表內時段的例外見下方。<a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html">日本假日日曆</a></p>
 <h3 class="sub">志賀高原｜五個夜滑雪場</h3>
@@ -375,7 +402,7 @@ details{break-inside:avoid}
 <p><b><a href="https://iwa-ppara.com/faq/">岩原</a></b><span>12/19–3/27 每晚 17:00–19:00，週六、12/29–1/2、1/10、3/21 延至 20:00。平常開第 1、2 雙人纜車，延長日加開第 3。<a href="https://iwa-ppara.com/price/">夜滑券 ¥1,500</a>。</span></p>
 <p><b><a href="https://www.kandatsu.com/price/">神立</a></b><span>12/18–3/27 週五、週六、日本假日前夕和 12/29–1/2，18:00–翌日 02:00。夜滑券 ¥4,900，四小時 ¥3,900。只開部分纜車，滑到凌晨要預先安排回程。</span></p>
 <p><b><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a></b><span>12/29–1/1 及 1/2–3/13 的週六日。15:30 開始，週六及 1/10 至 20:00，其餘至 19:00。最長 1.6 km，成人 ¥2,300。第 1 雙人纜車週六 18:30、週日 17:30 收班，晚到先查場內接駁。</span></p>
-<p><b><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a></b><span>新潟縣觀光資料列 12/18–3/21、17:00–20:30。資料列出期間與時段，未逐日確認，因此另列，沒有算進上表的七晚結果。</span></p>
+<p><b><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a></b><span><a href="https://www.princehotels.co.jp/ski/naeba/winter/faq/">苗場官方問答</a>列旺季每日夜滑，<a href="https://www.princehotels.co.jp/file.jsp?id=205769">2026–27 雪場圖</a>列 12/18–3/21，營業至 20:00。新潟縣觀光頁列 17:00–20:30，查詢以 17:00 開始、20:00 收班估算，當日以營運方公告為準。</span></p>
 </div></section>
 <section id="ride"><div class="over">03　機場包車</div>
 <h2>雪天包車，幾點能到飯店？</h2>
@@ -383,17 +410,17 @@ details{break-inside:avoid}
 <div class="datebox" id="driveform" hidden><label for="departure">實際發車時間</label><input id="departure" type="time" value="10:00" required><button id="reset" type="button">重設為 10:00</button><span class="note">日本時間，從機場上車後算起</span></div>
 <p class="note" id="departureInfo" aria-live="polite">抵達範例以 10:00 出發估算。入境、領雪具、等司機與裝車請另留時間。</p>
 <div class="gridbox drives"><table aria-label="機場包車冬季行車及抵達時間"><thead><tr><th>機場 → 飯店</th><th>一般冬季</th><th>持續降雪</th></tr></thead><tbody>
-<tr><th scope="row">羽田 → 上越國際<small>HND 出發</small></th><td data-label="一般冬季"><b>3 小時 30 分</b><b>至 4 小時</b><span data-eta="210,240">13:30–14:00 抵達</span></td><td data-label="持續降雪"><b>4 小時 15 分</b><b>至 5 小時 15 分</b><span data-eta="255,315">14:15–15:15 抵達</span></td></tr>
-<tr><th scope="row">羽田 → 一之瀨<small>HND 出發</small></th><td data-label="一般冬季"><b>5 小時</b><b>至 5 小時 30 分</b><span data-eta="300,330">15:00–15:30 抵達</span></td><td data-label="持續降雪"><b>6 小時 15 分</b><b>至 7 小時 15 分</b><span data-eta="375,435">16:15–17:15 抵達</span></td></tr>
-<tr><th scope="row">名古屋中部 → 一之瀨<small>NGO 出發</small></th><td data-label="一般冬季"><b>5 小時 45 分</b><b>至 6 小時 15 分</b><span data-eta="345,375">15:45–16:15 抵達</span></td><td data-label="持續降雪"><b>7 小時</b><b>至 8 小時</b><span data-eta="420,480">17:00–18:00 抵達</span></td></tr>
-<tr><th scope="row">名古屋中部 → 上越國際<small>NGO 出發</small></th><td data-label="一般冬季"><b>7 小時</b><b>至 7 小時 30 分</b><span data-eta="420,450">17:00–17:30 抵達</span></td><td data-label="持續降雪"><b>8 小時 15 分</b><b>至 9 小時 15 分</b><span data-eta="495,555">18:15–19:15 抵達</span></td></tr>
+<tr><th scope="row">羽田 → 上越國際<small>HND 出發</small></th><td data-label="一般冬季"><b>3 小時 45 分</b><b>至 4 小時 15 分</b><span data-eta="225,255">13:45–14:15 抵達</span></td><td data-label="持續降雪"><b>4 小時 30 分</b><b>至 5 小時 30 分</b><span data-eta="270,330">14:30–15:30 抵達</span></td></tr>
+<tr><th scope="row">羽田 → 一之瀨<small>HND 出發</small></th><td data-label="一般冬季"><b>5 小時 15 分</b><b>至 5 小時 45 分</b><span data-eta="315,345">15:15–15:45 抵達</span></td><td data-label="持續降雪"><b>6 小時 30 分</b><b>至 7 小時 30 分</b><span data-eta="390,450">16:30–17:30 抵達</span></td></tr>
+<tr><th scope="row">名古屋中部 → 一之瀨<small>NGO 出發</small></th><td data-label="一般冬季"><b>6 小時</b><b>至 6 小時 30 分</b><span data-eta="360,390">16:00–16:30 抵達</span></td><td data-label="持續降雪"><b>7 小時 15 分</b><b>至 8 小時 15 分</b><span data-eta="435,495">17:15–18:15 抵達</span></td></tr>
+<tr><th scope="row">名古屋中部 → 上越國際<small>NGO 出發</small></th><td data-label="一般冬季"><b>7 小時 15 分</b><b>至 7 小時 45 分</b><span data-eta="435,465">17:15–17:45 抵達</span></td><td data-label="持續降雪"><b>8 小時 30 分</b><b>至 9 小時 30 分</b><span data-eta="510,570">18:30–19:30 抵達</span></td></tr>
 
 </tbody></table></div>
-<p class="note">一般冬季指路面已清雪、車流順暢。持續降雪指道路仍可通行，有降速、除雪或短暫回堵。以上是安排行程用的預留時間，沒有即時交通資料，也沒有包含用餐、入住、換裝或租雪具。</p>
+<p class="note">一般冬季指路面已清雪、車流順暢。持續降雪指道路仍可通行，有降速、除雪或短暫回堵。以上是安排行程用的預留時間，東京尖峰塞車仍可能超時，試算沒有即時交通資料，也沒有包含用餐、入住、換裝或租雪具。</p>
 <p class="rankline"><strong>大雪封路時，表格上限不適用。</strong>能見度差或路面結冰時，部分高速路段可能限速 50–80 km/h，除雪車作業也會讓車流放慢。若預防性封路、塞車或需繞行，請以包車司機確認的路況為準，首晚行程留彈性。</p>
 <div class="links"><a href="https://www.drivetraffic.jp/">高速公路即時路況</a> <a href="https://www.shigakogen.gr.jp/road_condition.html">志賀山路與封閉路段</a> <a href="https://www.c-nexco.co.jp/special/snow/point.html">雪天限速</a> <a href="https://www.c-nexco.co.jp/special/yobouteki/">預防性封路說明</a></div>
 <h3 class="sub">時間怎麼估？</h3>
-<p>先取 NEXCO 普通車的交流道間參考車程，加飯店公布的最後一段，再向上取整至 15 分鐘。下表公里數僅計高速段，點數字可查路線。包車實際走法依飯店位置、天氣與當日路況調整。</p>
+<p>先取 NEXCO 普通車的交流道間參考車程，加飯店公布的最後一段，再向上取整至 15 分鐘。每條路線另留 <strong>15 分鐘</strong> 從航廈到高速入口，另加表中的休息和天氣緩衝。下表公里數僅計高速段，點數字可查路線。包車實際走法依飯店位置、天氣與當日路況調整。</p>
 <div class="gridbox compare basis"><table aria-label="機場包車車程估算依據"><thead><tr><th>路線</th><th>高速段</th><th>下交流道後</th><th>休息</th><th>降雪另留</th></tr></thead><tbody>
 <tr><th scope="row">羽田 → 上越國際</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E7%A9%BA%E6%B8%AF%E4%B8%AD%E5%A4%AE&amp;arrivePlaceKana=%E5%A1%A9%E6%B2%A2%E7%9F%B3%E6%89%93">222.8 km・2 小時 48 分</a></td><td data-label="下交流道後">約 10 分</td><td data-label="休息">15 分</td><td data-label="降雪另留">60–120 分</td></tr>
 <tr><th scope="row">羽田 → 一之瀨</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E7%A9%BA%E6%B8%AF%E4%B8%AD%E5%A4%AE&amp;arrivePlaceKana=%E4%BF%A1%E5%B7%9E%E4%B8%AD%E9%87%8E">272.2 km・3 小時 19 分</a></td><td data-label="下交流道後">約 50 分</td><td data-label="休息">30 分</td><td data-label="降雪另留">90–150 分</td></tr>
@@ -417,32 +444,47 @@ details{break-inside:avoid}
 <tr><th scope="row"><a href="https://www.yuzawasnowlink.com/winter/">湯澤三山網購</a></th><td data-label="1 日">¥9,300</td><td data-label="2 日">¥17,500</td><td data-label="3 日">¥24,500</td><td data-label="可用範圍和夜滑">石打、GALA、湯澤高原</td></tr>
 <tr><th scope="row"><a href="https://www.yuzawasnowlink.com/winter/">湯澤三山現場</a></th><td data-label="1 日">¥10,300</td><td data-label="2 日">¥18,500</td><td data-label="3 日">¥26,500</td><td data-label="可用範圍和夜滑">同上，不含上越國際</td></tr>
 </tbody></table></div>
-<p class="note">「—」代表該票種的官網價目表未列多日價。中央區一般票價為 12/19–3/31。志賀全山網購多日券可在當季非連續使用。上越國際、岩原的共通券每日選一場，當天先到選定雪場換票。</p>
+<p class="note">「—」代表該票種的官網價目表未列多日價。中央區一般票價為 12/19–3/31。志賀全山一般 2–10 日券在官網或現場購買，均可於當季非連續使用。上越國際、岩原的共通券每日選一場，當天先到選定雪場換票。上越國際本季使用 Asoview 售票。單日普通券不含夜滑，多日普通券的有效時間至最後一天 17:00，前幾晚適用情形請核對<a href="https://jkokusai.co.jp/ski/lift/">票種說明</a>。</p>
 <div class="facts">
 <p><b>下午才到</b><span>上越國際和岩原 13:00 起至夜滑結束 ¥4,500，只想滑晚上則 17:00 起 ¥1,500。志賀中央區四小時券 ¥6,400，夜滑另外買。石打丸山一日券按首刷起算 8.5 小時，11:00 刷進可用至 19:30。<a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打計時方式</a></span></p>
 <p><b>三山共通券</b><span><a href="https://www.yuzawasnowlink.com/winter/">Yuzawa Snow Link</a> 預定 12/24–3/22，官網標示三山共 45 條雪道。另有五日券網購 ¥38,500、現場 ¥42,500。GALA 南區本季停開，三山總數不代表當日可滑條數。</span></p>
 </div></section>
 <section id="other"><div class="over">05　湯澤周邊</div>
-<h2>如果想每天換場，住哪裡方便？</h2>
-<p>想滑完直接回房，住上越國際飯店前。想從不同雪場挑雪況、吃飯或泡溫泉，住越後湯澤站附近。從上越國際出發，可先搭<a href="https://jkokusai.co.jp/ski/access/">飯店接駁車</a>到上越國際滑雪場前站，車程約 10 分鐘，再搭上越線到越後湯澤，或預約直達岩原的車。下表列出上越國際以外的 9 個選擇，車程從越後湯澤站起算，未含等車。</p>
-<div class="gridbox compare nearby"><table aria-label="越後湯澤周邊九場規模和交通"><thead><tr><th>雪場</th><th>雪道</th><th>最長</th><th>海拔（m）</th><th>怎麼去</th><th>適合的行程</th></tr></thead><tbody>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10687.html">神立</a></th><td data-label="雪道">16 條</td><td data-label="最長">3.5 km</td><td data-label="海拔（m）">460–1,000</td><td data-label="怎麼去"><a href="https://www.kandatsu.com/access/">東口接駁約 7 分</a></td><td data-label="適合的行程"><a href="https://www.kandatsu.com/faq/">地形與公園</a>，週末滑到凌晨</td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10691.html">湯澤高原</a></th><td data-label="雪道">8 條</td><td data-label="最長">5 km</td><td data-label="海拔（m）">370–1,170</td><td data-label="怎麼去"><a href="https://www.yuzawakogen.com/winter/">步行約 8 分</a></td><td data-label="適合的行程"><a href="https://www.yuzawakogen.com/winter/gelaende/">全景長線</a>，住溫泉街方便</td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10693.html">石打丸山</a></th><td data-label="雪道">23 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">256–920</td><td data-label="怎麼去"><a href="https://ishiuchi.or.jp/winter/access/">接駁約 10 分</a></td><td data-label="適合的行程"><a href="https://ishiuchi.or.jp/winter/ski/lift-course/">白天跨區</a>，夜滑最長 3 km</td></tr>
-<tr><th scope="row"><a href="https://gala.co.jp/winter/gelande/">GALA 湯澤</a></th><td data-label="雪道">16 條*</td><td data-label="最長">2.5 km</td><td data-label="海拔（m）">358–1,181</td><td data-label="怎麼去"><a href="https://gala.co.jp/winter/">接駁約 10 分</a></td><td data-label="適合的行程">冬季可直接到 GALA 站，免轉接駁</td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10683.html">湯澤中里</a></th><td data-label="雪道">16 條</td><td data-label="最長">2 km</td><td data-label="海拔（m）">458–702</td><td data-label="怎麼去"><a href="https://www.yuzawa-nakazato.com/winter/access/">區間車約 10 分</a></td><td data-label="適合的行程">越後中里站旁，<a href="https://www.yuzawa-nakazato.com/winter/gerende/course/">親子與樹林區</a></td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10690.html">岩原</a></th><td data-label="雪道">20 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">400–985</td><td data-label="怎麼去"><a href="https://iwa-ppara.com/access/">東口接駁約 10–15 分</a></td><td data-label="適合的行程"><a href="https://iwa-ppara.com/gelande/">寬坡練習</a>，可用上越共通票</td></tr>
-<tr><th scope="row"><a href="https://www.princehotels.co.jp/ski/winter/">神樂</a></th><td data-label="雪道">30 條*</td><td data-label="最長">6 km</td><td data-label="海拔（m）">620–1,845</td><td data-label="怎麼去"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">巴士至三俣約 18 分</a></td><td data-label="適合的行程">高海拔、雪季長，從三俣進場</td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10694.html">舞子</a></th><td data-label="雪道">26 條</td><td data-label="最長">6 km</td><td data-label="海拔（m）">260–920</td><td data-label="怎麼去"><a href="https://www.maiko-resort.com/winter/access.html">接駁約 20–30 分</a></td><td data-label="適合的行程"><a href="https://www.maiko-resort.com/winter/gelande.html">長距離滑行</a>，週末可接夜滑</td></tr>
-<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a></th><td data-label="雪道">24 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">900–1,789</td><td data-label="怎麼去"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">急行巴士約 37 分</a></td><td data-label="適合的行程">飯店前雪場，晚滑先確認回程</td></tr>
+<h2 id="hotel">從上越國際綠色廣場飯店，怎麼去其他雪場？</h2>
+<p><a href="https://jkokusai.co.jp/access/">Hotel Green Plaza Joetsu（ホテルグリーンプラザ上越）</a>就在上越國際的飯店前雪道旁。住這裡想換場，去岩原可先到附近的滑雪場前站，其餘八場可先搭飯店專車到越後湯澤。想提早上山或滑到晚上，表內也有從飯店直接包車的路線圖。</p>
+<div class="split guides">
+<article><h3>到越後湯澤站｜約 30 分鐘</h3>
+<p>住客專用，所有班次都要在<strong>前一天 12:00 前</strong>預約。請一起訂去回程，連住期間中途換場先確認可用班次。12/19–4/4 預定行駛，站端在東口右側的「広域観光駐車場」。</p>
+<p>從飯店 09:00 首班，約 09:30 抵達。從車站回飯店通常最晚 <strong>17:10</strong>，約 17:40 到。只有 12/25–3/19 的週五另開 20:30、22:00。指定日的 17:30 是從飯店發車。</p>
+<div class="links"><a href="https://jkokusai.co.jp/access/">住客接駁時刻與預約說明</a></div></article>
+<article><h3>到上越國際滑雪場前站｜約 10 分鐘</h3>
+<p>飯店 Connection 館正門上車，前往「上越国際スキー場前駅」。去岩原建議 <strong>08:35</strong> 出發，08:45 到，轉乘 09:10 的專車。岩原專車在車站上車，須另訂。</p>
+<p>飯店往這個近站的部分早班車標有 ■，須前一天 17:00 前向櫃檯預約。也可從近站搭上越線到越後湯澤。飯店電話（日本國內）025-782-1030。</p>
+<div class="links"><a href="https://jkokusai.co.jp/ski/access/">近站接駁時刻</a> <a href="https://iwa-ppara.com/wp-content/uploads/2026/11/2026-2027_busdia_20261105.pdf">岩原專車 PDF 第 3 頁</a></div></article>
+</div>
+<h3 class="sub">9 場去回程對照</h3>
+<p>以下以 <strong>2027/1/20 週三</strong>的班表為例。除岩原外，假設 09:00 從飯店發車、09:30 到越後湯澤東口，再按表轉車。回程接 17:10 回飯店的車。各場總耗時包含等車，從飯店發車算到指定下車點。表中的轉乘並無保證，遇雪可提前一班。</p>
+<div class="gridbox compare nearby"><table aria-label="九座雪場規模、越後湯澤與上越國際綠色廣場飯店出發及回程實例"><thead><tr><th>雪場</th><th>雪道</th><th>最長</th><th>海拔（m）</th><th>越後湯澤站出發</th><th>從綠色廣場飯店出發</th><th>回飯店怎麼接</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10687.html">神立</a><small>地形與公園</small></th><td data-label="雪道">16 條</td><td data-label="最長">3.5 km</td><td data-label="海拔（m）">460–1,000</td><td data-label="越後湯澤站出發"><a href="https://www.kandatsu.com/access/">東口免費車約 7 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 52 分</strong>東口 09:45 轉車，約 <b>09:52</b> 到。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E7%A5%9E%E7%AB%8B%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">16:25 發，約 16:32 抵東口。滑到凌晨要另約車。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10691.html">湯澤高原</a><small>溫泉街、長線</small></th><td data-label="雪道">8 條</td><td data-label="最長">5 km</td><td data-label="海拔（m）">370–1,170</td><td data-label="越後湯澤站出發"><a href="https://www.yuzawakogen.com/winter/">步行約 8 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 53 分（橘線）</strong>到站後步行，或東口 09:50 搭橘線，<b>09:53</b> 到。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E6%B9%AF%E6%B2%A2%E9%AB%98%E5%8E%9F%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%B1%B1%E9%BA%93%E9%A7%85%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">16:37 藍線發，16:40 抵東口。亦可步行回站。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10693.html">石打丸山</a><small>夜滑最長 3 km</small></th><td data-label="雪道">23 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">256–920</td><td data-label="越後湯澤站出發"><a href="https://ishiuchi.or.jp/winter/access/">免費直達約 10 分</a>，另有付費共用車</td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 1 小時 9 分</strong>東口 09:50 搭橘線，<b>10:09</b> 到中央口。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E7%9F%B3%E6%89%93%E4%B8%B8%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E4%B8%AD%E5%A4%AE%E5%8F%A3%20%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">中央口 16:20 藍線發，16:40 抵東口。夜滑需另排。</td></tr>
+<tr><th scope="row"><a href="https://gala.co.jp/winter/gelande/">GALA 湯澤</a><small>車站直通雪場</small></th><td data-label="雪道">16 條*</td><td data-label="最長">2.5 km</td><td data-label="海拔（m）">358–1,181</td><td data-label="越後湯澤站出發"><a href="https://gala.co.jp/winter/access/">東口接駁約 10 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 56 分</strong>東口 09:50 搭橘線，<b>09:56</b> 到。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=GALA%E6%B9%AF%E6%B2%A2%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%82%AB%E3%83%AF%E3%83%90%E3%83%B3%E3%82%AC%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">搭從石打回程的藍線，16:35 發、16:40 抵東口。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10683.html">湯澤中里</a><small>親子、樹林區</small></th><td data-label="雪道">16 條</td><td data-label="最長">2 km</td><td data-label="海拔（m）">458–702</td><td data-label="越後湯澤站出發"><a href="https://www.yuzawa-nakazato.com/winter/access/">西口免費車約 15 分</a>，搭區間車至越後中里約 10 分</td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 1 小時 5 分</strong>穿越車站到西口，09:50 發，<b>10:05</b> 到。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E6%B9%AF%E6%B2%A2%E4%B8%AD%E9%87%8C%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E4%B8%AD%E9%87%8C%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">16:20 發，16:35 抵西口，再走回東口停車場。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10690.html">岩原</a><small>寬坡、共通票</small></th><td data-label="雪道">20 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">400–985</td><td data-label="越後湯澤站出發"><a href="https://iwa-ppara.com/access/">東口接駁約 10–15 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 1 小時 9 分</strong>飯店 08:35 發，近站 09:10 轉預約車，<b>09:44</b> 到中腹。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E5%B2%A9%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC2%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">中腹 16:10 發，16:44 到近站。建議接 17:40，17:50 回飯店。</td></tr>
+<tr><th scope="row"><a href="https://www.princehotels.co.jp/ski/winter/">神樂</a><small>三俣入口</small></th><td data-label="雪道">30 條*</td><td data-label="最長">6 km</td><td data-label="海拔（m）">620–1,845</td><td data-label="越後湯澤站出發"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">巴士至三俣約 18 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 58 分（轉車較趕）</strong>09:40 普通車，<b>09:58</b> 到三俣。只有 10 分鐘轉車，錯過可接 11:00。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E3%81%8B%E3%81%90%E3%82%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E3%81%BF%E3%81%A4%E3%81%BE%E3%81%9F%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">三俣站 14:54 發，15:15 抵站。16:34 發、16:55 到的班次較趕。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10694.html">舞子</a><small>長距離滑行</small></th><td data-label="雪道">26 條</td><td data-label="最長">6 km</td><td data-label="海拔（m）">260–920</td><td data-label="越後湯澤站出發"><a href="https://www.maiko-resort.com/bus.html">東口 A 線到飯店約 20 分，B 線到日歸中心約 30 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 1 小時 20 分</strong>東口廣域停車場 09:50 搭 B 線，約 <b>10:20</b> 到日歸中心。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E8%88%9E%E5%AD%90%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E6%97%A5%E5%B8%B0%E3%82%8A%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">日歸中心 16:00 搭 B 線，約 16:30 抵東口。</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a><small>飯店前雪道</small></th><td data-label="雪道">24 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">900–1,789</td><td data-label="越後湯澤站出發"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">急行巴士約 37 分</a></td><td data-label="從綠色廣場飯店出發"><strong class="duration">約 2 小時 37 分（急行）</strong>11:00 急行，<b>11:37</b> 到苗場雪場。若趕上 09:40 普通車，10:18 到王子飯店。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%97%E3%83%A9%E3%82%B6%E4%B8%8A%E8%B6%8A%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E6%A8%BA%E9%87%8E%E6%B2%A2112-1&amp;destination=%E8%8B%97%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%20%E6%97%A5%E5%B8%B0%E3%82%8A%E3%82%B9%E3%82%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E6%96%B0%E6%BD%9F%E7%9C%8C&amp;travelmode=driving">飯店直達地圖</a></td><td data-label="回飯店怎麼接">雪場 16:15 發，16:55 到站僅餘 15 分。保守選王子飯店 14:15 發、14:58 到。</td></tr>
 </tbody></table></div>
-<p class="note">* GALA 常態 16 條含本季停開的南區 4 條，其餘北區 6、中央 5、下山 1 條最多合計 12 條。神樂的雪道數採營運方 Prince 列的 30 條，<a href="https://niigata-kankou.or.jp/ski/detail_10682.html">新潟縣觀光資料</a>列 32 條。海拔均為各場範圍。日間規模不等於夜間開放範圍。</p>
-<h3 class="sub">跨場交通與回程</h3>
+<p class="note">「飯店直達地圖」開啟 Google 地圖，起點固定在上越國際綠色廣場飯店，供包車或計程車確認目的地。沒有自動叫車。直接到石打丸山或舞子可省去繞回越後湯澤的轉乘。搭車帶雪具時，訂車前確認載客量與雪板空間。</p>
+<p class="note">* GALA 常態 16 條含本季停開的南區 4 條，其餘北區 6、中央 5、下山 1 條最多合計 12 條。神樂的雪道數採營運方 Prince 列的 30 條，<a href="https://niigata-kankou.or.jp/ski/detail_10682.html">新潟縣觀光資料</a>列 32 條。海拔為全場範圍。</p>
+<div class="links"><a href="https://www.kandatsu.com/faq/">神立雪道</a> <a href="https://www.yuzawakogen.com/winter/gelaende/">湯澤高原全景道</a> <a href="https://ishiuchi.or.jp/winter/ski/lift-course/">石打分區</a> <a href="https://www.yuzawa-nakazato.com/winter/gerende/course/">中里親子區</a> <a href="https://iwa-ppara.com/gelande/">岩原寬坡</a> <a href="https://www.maiko-resort.com/winter/gelande.html">舞子長線</a> <a href="https://www.maiko-resort.com/winter/access.html">舞子交通</a></div>
+<h3 class="sub">換場費用、預約與夜滑回程</h3>
 <ul class="routes">
-<li><strong>上越國際 ⇄ 岩原</strong>免費直達車需在前一天 17:00 前向 Hotel Green Plaza 上越預約（日本國內 025-782-1030）。上越國際滑雪場前站 09:10、15:30 出發，09:44、16:05 到岩原中腹。回程 09:45、16:10 從中腹出發，10:30、16:44 抵站。<b>末班在夜滑前就走了。</b><a href="https://iwa-ppara.com/access/">接駁與預約資訊</a></li>
-<li><strong>越後湯澤站 ⇄ 岩原</strong>平日從岩原中腹回東口的定期車末班 17:30，假日班表末班 18:20。想滑到關場需另找回程。<a href="https://iwa-ppara.com/access/">查平日與假日班表</a></li>
+<li><strong>岩原專車每天都要預約。</strong>免費直達車須在前一天 17:00 前向上越國際綠色廣場飯店預約。上越國際滑雪場前站 09:10、15:30 出發，09:44、16:05 到岩原中腹。回程 09:45、16:10 發車，10:30、16:44 抵站。16:45 往飯店只差 1 分鐘，請勿依賴。<a href="https://iwa-ppara.com/wp-content/uploads/2026/11/2026-2027_busdia_20261105.pdf">專車時刻表</a></li>
+<li><strong>夜滑前先訂回程。</strong>岩原中腹回越後湯澤東口的定期車平日末班 17:30，假日班表末班 18:20，兩者都早於夜滑結束。神立夜滑日有回車站的深夜車，滑到翌日 02:00 時已無飯店接駁。<a href="https://iwa-ppara.com/access/">岩原班表</a>　<a href="https://www.kandatsu.com/access/">神立夜班</a></li>
+<li><strong>三山換場怎麼付費？</strong>12/24–3/22，NASPA、湯澤高原、GALA 和石打丸山的共用藍線、橘線，小學生以上當天每趟 ¥100 或網路預購一天 ¥100，學齡前免費。上車可感應信用卡或掃碼，不收交通 IC 卡。石打自營直達車仍免費，GALA 自營車這段期間也收費。<a href="https://www.yuzawakogen.com/topics/4shuttle_bus/">票價與支付方式</a>　<a href="https://www.yuzawasnowlink.com/wp-content/uploads/2026/12/2026shuttlebus_a4.pdf">橘線、藍線站序與班表</a></li>
 <li><strong>石打丸山 ⇄ GALA ⇄ 湯澤高原</strong>石打與 GALA 間先查連絡纜車，停駛時可改接駁。GALA 與湯澤高原本季需搭接駁車。已買單場一日券可向指定窗口查詢加 ¥3,000 升級的條件。<a href="https://www.yuzawasnowlink.com/winter/">三山連絡與升級</a></li>
-<li><strong>越後湯澤站 ⇄ 神樂、苗場</strong>平日班表範例為 08:40 出發，08:58 到神樂三俣，09:17 到苗場雪場、09:25 到苗場王子飯店。普通車停靠站不同，假日另查。<a href="https://www.minamiechigo.co.jp/">南越後交通</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">冬季平日班表 PDF</a></li>
+<li><strong>越後湯澤站 ⇄ 神樂、苗場</strong>住車站旁可選平日 08:40 急行，08:58 到三俣，09:17 到苗場雪場、09:25 到苗場王子飯店。從飯店搭 09:00 接駁無法趕上這班。普通車停靠站不同，假日及年末年初另查。<a href="https://www.minamiechigo.co.jp/">南越後交通</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">平日 PDF</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/holiday/crystalR8-12-all-h.pdf">假日 PDF</a></li>
 </ul></section>
 <footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　資料核對於 2026 年 12 月 16 日。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
 </main>
@@ -462,6 +504,7 @@ function available(id,date){
  const v=date.iso, day=date.day, between=(a,b)=>v>=a&&v<=b;
  const eve=['2027-01-10','2027-02-10','2027-02-22','2027-03-21'].includes(v);
  if(shiga[id])return shiga[id].includes(v);
+ if(id==='naeba')return between('2026-12-18','2027-03-21');
  if(id==='jk')return between('2026-12-19','2027-03-22');
  if(id==='iwa')return between('2026-12-19','2027-03-27');
  if(id==='ish')return between('2026-12-26','2027-02-27')||(v.startsWith('2027-03')&&([5,6].includes(day)||eve));

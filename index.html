@@ -2,11 +2,11 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-m/Lt4YFIBtKdkZWPOrCaAmJP0BmZIhXtf06nJjKZf04='; script-src 'sha256-e7P1lbBhrpzH+cBwNo7roPImlbbCWST5NI78/dHD0ig='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-bpD/PWnX7kGjGT9/F6R7gcEMLRW90bcg1Ev/cVCYKbg='; script-src 'sha256-ZUbnH56oL2bLBpqXIP5h/3UzhY+4Hf9oUxokFosDPKg='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<title>志賀高原 × 上越國際｜2026–27 雪季交通與夜滑指南</title>
+<title>志賀高原 × 上越國際｜2026–27 雪場規模、冬季包車與夜滑指南</title>
 <style>
 :root{color-scheme:light;--navy:#102e46;--teal:#006963;--line:#cfdee4;--mist:#edf4f7;--gray:#476073;--sky:#97efe3}
 *{box-sizing:border-box}
@@ -62,9 +62,6 @@ thead th{color:#365267;font-size:.9rem;background:#e5eef3}
 .week a{display:inline-block}
 .week small{display:none}
 .rankline{margin-top:1em;border-left:3px solid #ed9156;padding-left:14px}
-.travel{margin-top:16px}
-.travel th{width:24%}
-.travel td:nth-child(2){width:23%;font-weight:700;color:var(--teal);white-space:nowrap}
 .links{margin-top:9px;display:flex;gap:8px 18px;flex-wrap:wrap;font-size:.94rem}
 .routes{padding:0;margin:12px 0 0;list-style:none}
 .routes li{background:white;padding:16px 20px;border-left:3px solid #9bb7c8}
@@ -88,14 +85,9 @@ section{margin:24px 0 30px}
 .week th{font-size:.94rem}
 .days{display:grid;grid-template-columns:1.7fr repeat(7,1fr);gap:3px}
 button{padding:3px 0;min-width:0;font-size:.97rem}
-.travel thead{display:none}
-.travel tbody,.travel th,.travel td{display:block;width:auto;border:none;padding:0}
-.travel tr{display:grid;grid-template-columns:1fr auto;padding:13px 12px;gap:2px 5px}
-.travel tr+tr{border-top:1px solid var(--line)}
-.travel td:nth-child(2){width:auto;font-size:.95rem}
-.travel td:last-child{grid-column:1/-1;color:#3b5568}
+
 }
-@media(max-width:370px){.travel tr{grid-template-columns:1fr}.week small{font-size:.76rem}.week tr>*:first-child{padding-left:5px}}
+@media(max-width:370px){.week small{font-size:.76rem}.week tr>*:first-child{padding-left:5px}}
 @media print{
 @page{size:A4;margin:14mm}
 body{background:white;font-size:10.8pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -120,9 +112,138 @@ h2{font-size:15pt}
 footer,.links,.note{font-size:9pt}
 tr,li,article{break-inside:avoid}
 }
+
+html{scroll-padding-top:10px}
+body{overflow-wrap:break-word}
+h2,.sub,summary{break-after:avoid}
+.over{font-size:.88rem;color:var(--teal);font-weight:750;letter-spacing:.12em;margin-bottom:6px}
+section[id]{border-top:1px solid #c4d9df;padding-top:25px}
+#size{border:none;padding-top:0}
+.notice{border:1px solid #efd3b1;background:#fff7e9;color:#683912;border-radius:10px;padding:12px 18px;font-size:.95rem;margin-top:-19px}
+.guide,.guides{margin:18px 0;gap:16px}
+.guides article{background:#fff;border-radius:11px;padding:16px 19px;border:1px solid var(--line)}
+article p+p{margin-top:10px}
+.compare,.bus,.drives{margin-top:16px}
+.compare :is(th,td){padding:11px 10px;font-size:.96rem}
+.compare .total{background:#e4f6f2;color:#075f59;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;padding:18px 0;margin:16px 0;background:#193b54;color:#fff;text-align:center;border-radius:12px;font-size:.92rem}
+.stats b{display:block;line-height:1.5;color:#a4f4e2;font-size:clamp(1.32rem,2.1vw,1.7rem)}
+.stats a{color:white}
+.stats>div+div{border-left:1px solid #416176}
+details{margin-top:8px;background:white;border:1px solid var(--line);border-radius:10px;padding:0 16px}
+summary{padding:13px 0;cursor:pointer;color:var(--teal);font-weight:700}
+details[open]{padding-bottom:15px}
+details .note{margin:7px 0}
+.mini :is(th,td){padding:8px 13px}
+.sub{font-size:1.2rem;margin:24px 0 9px}
+.facts{border-top:1px solid var(--line)}
+.facts p{display:grid;grid-template-columns:165px 1fr;align-items:start;padding:12px 0;border-bottom:1px solid var(--line);gap:6px 16px}
+.facts b{color:#175278}
+.facts p span a{display:inline}
+.datebox{display:flex;flex-wrap:wrap;gap:9px;align-items:center;background:#e0eef3;padding:14px;border-radius:11px;margin:15px 0 0}
+.datebox label{font-weight:700}
+.datebox .note{margin:0}
+input{font:inherit;color:var(--navy);background:white;border:1px solid #7b9daa;border-radius:6px;padding:6px 10px;min-height:42px;max-width:100%}
+.datebox button{font-size:.94rem;padding:5px 12px}
+.days button{font-weight:700}
+.week thead th{white-space:nowrap}
+.week thead th span{font-size:.96em}
+.week thead th:first-child,.week thead th:last-child{white-space:normal}
+.week td.on{background:#e3f6f2;color:#00675c}
+.week tbody th{font-size:.97rem}
+.week td:last-child{font-size:.92rem}
+.week td.active,.week th.active{box-shadow:inset 3px 0 #148276,inset -3px 0 #148276}
+#result{min-height:1.7em}
+.drives th small,.drives td span{display:block;font-weight:400;color:var(--gray);font-size:.92rem}
+.drives td{font-weight:700;color:#096660}
+.drives td:last-child,.drives thead th:last-child{background:#fff6e8;color:#94400b}
+.drives thead th:last-child{background:#ffe6c7}
+.drives td b{white-space:nowrap;display:inline-block;margin-right:4px;font-weight:700}
+.drives th{width:31%}
+.drives td{width:34.5%}
+.top{float:right;margin-left:8px}
+@media(max-width:960px){
+.compare thead{display:none}
+.compare :is(table,tbody){display:block}
+.compare tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 16px;gap:6px 14px}
+.compare tr+tr{border-top:1px solid var(--line)}
+.compare tr>:is(th,td){border:0;padding:0}
+.compare th{grid-column:1/-1;font-size:1.02rem}
+.compare td{display:flex;flex-direction:column;font-size:.95rem}
+.compare td:before{content:attr(data-label);color:#476073;font-size:.79rem;font-weight:500}
+.compare:not(.nearby) td:last-child,.nearby td:nth-child(5),.nearby td:nth-child(6),.basis td:nth-child(2){grid-column:1/-1}
+.basis td:nth-child(5){grid-column:auto!important}
+.compare.tickets tr{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 7px}
+.compare.tickets td:last-child,.nearby td:nth-child(5),.nearby td:nth-child(6){flex-direction:row;align-items:baseline;gap:8px}
+.compare.tickets td:last-child:before,.nearby td:nth-child(6):before{display:none}
+.nearby td:nth-child(5):before{flex-shrink:0}
+.compare.nearby tr{grid-template-columns:.8fr .94fr 1.6fr;gap:4px}
+}
+@media(max-width:760px){
+nav{gap:7px 0;justify-content:space-between;max-width:420px;font-size:clamp(.775rem,3.75vw,.97rem)}
+.guides article{padding:13px 14px}
+.stats{grid-template-columns:1fr 1fr;gap:14px 0}
+.stats div:nth-child(3){border:0}
+.notice{padding:11px 13px;margin-top:-13px}
+section[id]{padding-top:18px}
+.facts p{grid-template-columns:auto;gap:2px}
+.datebox{padding:10px;gap:6px}
+.datebox button{padding:5px 8px;font-size:.88rem}
+#start{flex:1 1 55%}
+.days button{font-size:clamp(.68rem,2.8vw,.96rem);letter-spacing:-.02em}
+.week thead th:not(:first-child){font-size:clamp(.68rem,2.84vw,.9rem);letter-spacing:-.03em;line-height:1.42}
+.week a{font-size:.91rem}
+.week small{font-size:.76rem}
+.week td.active,.week th.active{box-shadow:inset 1px 0 #148276,inset -1px 0 #148276}
+.mini :is(th,td){font-size:clamp(.73rem,3.3vw,.96rem);padding:8px 4px}
+.mini td{white-space:nowrap}
+details{padding:0 9px}
+.drives thead{display:none}
+.drives :is(table,tbody){display:block}
+.drives tr{display:grid;grid-template-columns:1fr 1fr}
+.drives tr+tr{border-top:1px solid var(--line)}
+.drives tbody :is(th,td){width:auto;padding:10px;border:0}
+.drives th{grid-column:1/-1;background:#e5eef3}
+.drives th small{display:inline;margin-left:8px}
+.drives td{font-size:clamp(.87rem,3.8vw,1.03rem);padding:10px 6px}
+.drives td:before{display:block;content:attr(data-label);font-size:.83rem;font-weight:500}
+.drives td span{font-size:.87rem}
+.nearby td{font-size:clamp(.83rem,3.6vw,.95rem)}
+}
+@media(max-width:370px){
+.datebox button{flex:1 0 28%;font-size:.78rem;padding:4px;white-space:nowrap}
+input{padding:5px}
+.week tr>*:first-child{width:32%}
+.week small{font-size:.68rem}
+.week a{font-size:.84rem}
+.days{grid-template-columns:1.35fr repeat(7,1fr);gap:1px}
+.days button{font-size:.65rem}
+.compare tr{padding:10px}
+.compare.tickets td{font-size:.88rem}
+.drives td span{font-size:.76rem}
+.drives th small{font-size:.81rem}
+}
+@media(max-width:520px){.drives td b{display:block}.drives td span{margin-top:5px}}
+@media print{
+.datebox, #range,.top{display:none}
+.stats{grid-template-columns:repeat(4,1fr);padding:8px}
+.guides{gap:8px}
+.guides article{padding:10px}
+.compare :is(th,td),.mini :is(th,td),.drives :is(th,td){padding:6px 4px;font-size:9pt}
+.compare table,.drives table{display:table}
+.compare thead,.drives thead{display:table-header-group}
+.compare tbody,.drives tbody{display:table-row-group}
+.compare tr,.drives tr{display:table-row}
+.compare tr>:is(th,td),.drives tbody :is(th,td){display:table-cell!important;border-bottom:1px solid #cee}
+.compare td:before,.drives td:before{display:none}
+#night,#ride,#price,#other{break-before:page}
+.facts p,.rankline,.datebox,tr{break-inside:avoid}
+section[id]{padding-top:8px}
+details{break-inside:avoid}
+}
 </style>
 </head>
-<body>
+<body id="top">
 <header>
 <svg viewBox="0 0 700 360" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -152,71 +273,285 @@ tr,li,article{break-inside:avoid}
 <div class="wrap">
 <div class="flag">日本滑雪指南　2026 / 27</div>
 <h1>志賀高原 <i>×</i> 上越國際</h1>
-<p>想每天滑到晚上九點，還是白天多滑幾座山？<br>比較交通和夜滑時間，選出適合的住宿地點。</p>
-<nav aria-label="章節"><a href="#night">夜滑週表</a><a href="#ride">機場交通</a><a href="#other">湯澤換場</a></nav>
+<p>從羽田或名古屋包車，雪天幾點到飯店？<br>比較雪道和交通，再選日期查連續七晚的夜滑。</p>
+<nav aria-label="章節"><a href="#size">雪場規模</a><a href="#night">七晚夜滑</a><a href="#ride">機場包車</a><a href="#price">雪票比較</a><a href="#other">湯澤周邊</a></nav>
 </div></header><main>
 <section class="split" aria-label="住宿比較">
-<article class="choice"><h2>想天天夜滑，住上越國際</h2>
-<p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>，最長可滑 6 公里。夜間開放長峰與飯店前兩區。住在雪場旁，滑完方便回房。</p>
-<p>成人一日券 ¥5,500，含夜滑的「一日券＋」¥5,800。只滑夜場 ¥1,500。</p>
-<div class="links"><a href="https://niigata-kankou.or.jp/spot/detail_10698.html">雪場規模</a><a href="https://jkokusai.co.jp/ski/lift/">上越國際票價</a></div></article>
-<article class="choice"><h2>想白天跨區，住一之瀨</h2>
-<p>長野縣志賀高原，家庭、鑽石和山之神合計 <em>8 條雪道、7 座纜車</em>。全山共通券涵蓋 18 個雪場、45 座纜車，部分區域需搭車接駁。</p>
-<p>一般週從週三滑到週六，能連滑四晚。一之瀨家庭的成人夜滑券另購 ¥3,000。</p>
-<div class="links"><a href="https://shigakogen.co.jp/snow-slope/">中央區雪場</a><a href="https://shigakogen-ski.or.jp/ticket/">全山共通券</a><a href="https://shigakogen.co.jp/lift-price/">夜滑票價</a></div></article>
+<article class="choice"><h2>每晚都想滑，住上越國際</h2>
+<p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>。羽田包車遇持續降雪，預留  <a href="#ride">4 小時 15 分至 5 小時 15 分</a>。12/19–3/22 預定每天 17:00–21:00 開放長峰與飯店前兩處夜滑。</p>
+<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。想每天換雪場，可以改住<a href="#other">越後湯澤站附近</a>。</p></article>
+<article class="choice"><h2>白天想跨區，住一之瀨</h2>
+<p>長野縣志賀高原，一之瀨三場合計 <em>8 條雪道、7 座纜車</em>。羽田包車遇持續降雪，預留  <a href="#ride">6 小時 15 分至 7 小時 15 分</a>。買全山券可玩 18 個雪場，部分區域需搭接駁車。</p>
+<p>一之瀨家庭一般週三至週六夜滑，另購 ¥3,000。想連滑七晚，可選 <a href="#night">12/24–1/2 的跨年檔期</a>。</p></article>
 </section>
-<section id="night"><h2>哪幾天可以夜滑？</h2>
-<p>以 2027 年 1 月中至 2 月 27 日的一般週為例，略過日本假日、假日前夕與加開。時間均為日本當地時間。</p>
-<div class="days" id="pick" role="group" aria-label="選擇星期" hidden><button type="button" aria-pressed="true" aria-label="整週">整週</button><button type="button" aria-pressed="false" aria-label="星期一">一</button><button type="button" aria-pressed="false" aria-label="星期二">二</button><button type="button" aria-pressed="false" aria-label="星期三">三</button><button type="button" aria-pressed="false" aria-label="星期四">四</button><button type="button" aria-pressed="false" aria-label="星期五">五</button><button type="button" aria-pressed="false" aria-label="星期六">六</button><button type="button" aria-pressed="false" aria-label="星期日">日</button></div>
-<p id="result" aria-live="polite"></p>
-<div class="gridbox">
-<table class="week" aria-label="一般週夜滑營業日和時間">
-<thead><tr><th scope="col">雪場</th><th scope="col">一</th><th scope="col">二</th><th scope="col">三</th><th scope="col">四</th><th scope="col">五</th><th scope="col">六</th><th scope="col">日</th><th scope="col">夜滑時間</th></tr></thead>
-<tbody><tr><th scope="row"><a href="https://jkokusai.co.jp/ski/gelande_course/nighter/">上越國際</a><small>17:00–21:00</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>17:00–21:00</td></tr>
-<tr><th scope="row"><a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打丸山</a><small>16:00–20:00</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>16:00–20:00</td></tr>
-<tr><th scope="row"><a href="https://iwa-ppara.com/faq/">岩原</a><small>17:00–19:00¹</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>17:00–19:00¹</td></tr>
-<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-family-ski/">一之瀨家庭</a><small>18:30–21:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td aria-label="無固定夜滑">–</td><td>18:30–21:00</td></tr>
-<tr><th scope="row"><a href="https://www.kandatsu.com/price/">神立</a><small>18:00–翌日 02:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td aria-label="無固定夜滑">–</td><td>18:00–翌日 02:00</td></tr>
-<tr><th scope="row"><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a><small>15:30–週六 20:00<br>週日 19:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>15:30–週六 20:00<br>週日 19:00</td></tr></tbody></table></div>
-<p class="note">✓ 固定夜滑　– 未排固定夜滑。點雪場名稱可看官網。¹ 岩原週六及部分指定日延長到 20:00。神立也有部分假日前夕營業。</p>
-<p class="rankline"><strong>三月要留意日期。</strong> 上越國際預定 12/19–3/22、岩原 12/19–3/27 每晚營業。石打丸山 12/26–2/27 每晚開放，三月改為週五、週六及日本假日前夕。石打丸山的「ハツカ石口」夜滑僅限週六，最晚到 2/27，平日建議走中央口。</p>
-<p class="rankline"><strong>志賀高原有跨年特例。</strong> 一之瀨家庭 12/24–3/21 以週三至週六為主，年末年初、1/10 及 3/21 另有安排，三月平日提早至 20:45 結束。平常換場也湊不滿每週七晚。熊之湯三月下旬需區分早朝與夜滑，訂房前請核對<a href="https://www.kumanoyu.co.jp/lift/">熊之湯當季日曆</a>和<a href="https://www.shigakogen-ski.or.jp/nighter/">全區夜滑日曆</a>。</p>
-</section>
-<section id="ride"><h2>從機場到雪場，多久能到？</h2>
-<p>以下按冬季大眾運輸估算，含一般轉車與候車時間，從機場車站算到雪場站牌或車站。入境、領雪具、入住及租借時間需另計。</p>
-<div class="gridbox travel"><table aria-label="四條大眾運輸路線與時間"><thead><tr><th>出發地與目的地</th><th>單程估時</th><th>主要轉乘</th></tr></thead><tbody>
-<tr><th scope="row">羽田 → 上越國際</th><td>2.5–3.5 小時</td><td>東京站搭上越新幹線，在越後湯澤轉 JR 上越線。</td></tr>
-<tr><th scope="row">羽田 → 一之瀨</th><td>4–5 小時</td><td>東京站搭北陸新幹線，在長野站東口轉急行巴士。</td></tr>
-<tr><th scope="row">中部 → 上越國際</th><td>4.5–5.5 小時</td><td>名鐵到名古屋，搭新幹線經東京、越後湯澤，再轉 JR 上越線。</td></tr>
-<tr><th scope="row">中部 → 一之瀨</th><td>6–7.5 小時</td><td>名鐵到名古屋，搭特急信濃號至長野，再轉急行巴士。</td></tr>
+<aside class="notice"><b>12/16 開季提醒</b>　上越國際因少雪至 12/18 暫不開放，12/19 起視降雪決定。一之瀨家庭自 12/10 暫停營運，尚未公布恢復日期。石打丸山也暫緩原訂 12/18 的滑雪開放。下方列的是預定班表，出發前請查 <a href="https://jkokusai.co.jp/ski/gelande/">上越國際雪況</a>、<a href="https://ishiuchi.or.jp/winter/access/">石打丸山公告</a>、<a href="https://www.shigakogen.gr.jp/ski-info-jpn.html">志賀開放狀況</a>。</aside>
+<section id="size"><div class="over">01　雪場規模</div>
+<h2>白天能滑多遠？</h2>
+<p>一之瀨家庭是三場之一，三場又都在志賀中央區內。比較住宿門口的雪道時看單場，規劃一整天跨區時再看全山。</p>
+<div class="gridbox compare"><table aria-label="一之瀨各場、中央區、志賀全山與上越國際比較">
+<thead><tr><th>雪場範圍</th><th>雪道</th><th>纜車</th><th>海拔（公尺）</th><th>高低差</th><th>最長滑行</th><th>最陡</th><th>初／中／高級</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-family-ski/">一之瀨家庭</a></th><td data-label="雪道">4 條</td><td data-label="纜車">4 座</td><td data-label="海拔（公尺）">1,620–1,940</td><td data-label="高低差">320 m</td><td data-label="最長滑行">3.2 km</td><td data-label="最陡">30°</td><td data-label="初／中／高級">40 / 30 / 30%</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-diamond-ski/">一之瀨鑽石</a></th><td data-label="雪道">2 條</td><td data-label="纜車">2 座</td><td data-label="海拔（公尺）">1,595–1,700</td><td data-label="高低差">105 m</td><td data-label="最長滑行">0.6 km</td><td data-label="最陡">21°</td><td data-label="初／中／高級">30 / 50 / 20%</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-yamanokami-ski/">一之瀨山之神</a></th><td data-label="雪道">2 條</td><td data-label="纜車">1 座</td><td data-label="海拔（公尺）">1,595–1,700</td><td data-label="高低差">105 m</td><td data-label="最長滑行">0.8 km</td><td data-label="最陡">15°</td><td data-label="初／中／高級">50 / 50 / 0%</td></tr>
+<tr class="total"><th scope="row">一之瀨三場合計</th><td data-label="雪道">8 條</td><td data-label="纜車">7 座</td><td data-label="海拔（公尺）">1,595–1,940</td><td data-label="高低差">345 m*</td><td data-label="最長滑行">3.2 km</td><td data-label="最陡">30°</td><td data-label="初／中／高級">依各場而異</td></tr>
+<tr class="total"><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10698.html">上越國際全場</a></th><td data-label="雪道">22 條</td><td data-label="纜車">19 座</td><td data-label="海拔（公尺）">200–1,017</td><td data-label="高低差">817 m</td><td data-label="最長滑行">6 km</td><td data-label="最陡">38°</td><td data-label="初／中／高級">30 / 50 / 20%</td></tr>
 </tbody></table></div>
-<p class="note">中部指名古屋中部國際機場（NGO）。前往一之瀨，長野站 14:30 的直達巴士若沒搭上，下一班 17:05 出發，預定 18:36 到雪場。攜帶雪具建議提早到站。</p>
-<div class="links"><a href="https://www.tokyo-haneda.com/access/train/index.html">羽田機場</a><a href="https://www.centrair.jp/access/train.html">中部機場</a><a href="https://www.nagadenbus.co.jp/express/winter/shigakogen/">長電冬季巴士</a><a href="https://jkokusai.co.jp/ski/access/">上越國際交通</a></div>
+<p class="note">* 三場高低差為海拔範圍，單趟能滑的落差依路線而定。難度欄為各場公布的比例。上越國際有雙人 13 座、三人 3 座、四人 3 座纜車。設施數不代表當天全開。</p>
+<div class="stats"><div><b>13 場</b><a href="https://shigakogen.co.jp/snow-slope/">志賀中央區</a></div><div><b>18 場</b><a href="https://shigakogen-ski.or.jp/ticket/">志賀全山</a></div><div><b>45 座</b>全山纜車與吊艙</div><div><b>約 80 km</b><a href="https://shigakogen-ski.or.jp/winter/e-book/2026-jp/index.html#6">全山雪道總長</a></div></div>
+<p><a href="https://shigakogen.co.jp/course/">志賀全山</a>分中央、燒額山、奧志賀、熊之湯、橫手山與澀峠等五區。由 Giant 的 1,325 m 至橫手山 2,307 m，跨區高度差約 982 m。官方全山圖列雪場面積 400 公頃，<a href="https://niigata-kankou.or.jp/ski/detail_10698.html">新潟縣觀光資料</a>列上越國際總面積 1,000 公頃。兩者的統計範圍不同，不能按面積倍數推算可滑範圍。</p>
+<div class="split guides">
+<article><h3>一之瀨的 8 條雪道怎麼選？</h3>
+<p><strong>家庭</strong>　初學從正面坡緩段或天狗林間道開始。天狗長 3.2 km，平均 10°、最大 13°。有經驗可選全景道或最陡 30° 的 Perfector。</p>
+<p><strong>鑽石</strong>　寬坡方便練轉彎。可搭雙人纜車接回家庭。<strong>山之神</strong>　由鑽石山頂往燒額山、奧志賀方向接續，回程留意山之神第 2 雙人纜車。</p>
+<p class="note">家庭預定 12/5–5/5，08:30–16:30。鑽石與山之神預定 12/19–3/31，分別於 08:30、09:00 開始，均至 16:30。</p>
+<div class="links"><a href="https://www.shigakogen-ski.or.jp/">查即時纜車</a> <a href="https://shigakogen.co.jp/snow-slope/tanne-ski/">第 8 四人纜車屬於 Tanne 森</a></div></article>
+<article><h3>上越國際的 4 區怎麼滑？</h3>
+<p><strong>Mothers</strong>　飯店前練習、親子設施和長峰主坡都在這裡。<strong>Panorama</strong>　從山頂沿家庭林間道一路滑到日歸中心，最長約 6 km。</p>
+<p><strong>Active</strong>　週末開放，含最陡 38° 的大別當冠軍道。<strong>Forest</strong>　當間第 4 主道長 2 km。第 1–3 浪漫纜車與當間中心僅預定 12/29–3/7 的年末年初、週末和日本假日營運。</p>
+<p class="note">山麓 08:00 起陸續開放，預定 4/4 結季。2026–27 起停設半管與雪地公園。1/9–3/20 每週六預定有煙火。</p>
+<div class="links"><a href="https://jkokusai.co.jp/ski/gelande_course/">分區雪道圖</a> <a href="https://jkokusai.co.jp/ski/lift/">當間限制</a> <a href="https://jkokusai.co.jp/ski/news/">營運公告</a> <a href="https://jkokusai.co.jp/ski/hanabi/">煙火日期</a></div></article>
+</div>
+<details><summary>一之瀨全 8 條雪道的長度與坡度</summary>
+<div class="gridbox mini"><table aria-label="一之瀨各雪道數據"><thead><tr><th>雪道</th><th>級別</th><th>長度</th><th>平均／最大</th></tr></thead><tbody>
+<tr><th scope="row">家庭・正面</th><td>初級</td><td>1,000 m</td><td>15° / 26°</td></tr>
+<tr><th scope="row">家庭・天狗</th><td>初級</td><td>3,200 m</td><td>10° / 13°</td></tr>
+<tr><th scope="row">家庭・全景</th><td>中級</td><td>2,300 m</td><td>16° / 18°</td></tr>
+<tr><th scope="row">家庭・Perfector</th><td>高級</td><td>1,500 m</td><td>26° / 30°</td></tr>
+<tr><th scope="row">鑽石・Rabbit</th><td>初級</td><td>600 m</td><td>9° / 14°</td></tr>
+<tr><th scope="row">鑽石・主坡</th><td>中級</td><td>500 m</td><td>12° / 21°</td></tr>
+<tr><th scope="row">山之神・Monkey</th><td>初級</td><td>750 m</td><td>8° / 15°</td></tr>
+<tr><th scope="row">山之神・羚羊</th><td>中級</td><td>800 m</td><td>8° / 15°</td></tr></tbody></table></div>
+<p class="note">級別依各場介紹。正面坡分段有陡緩差異，若想走坡度較小的長線，選天狗。夜滑僅開指定範圍。</p></details>
+<details><summary>志賀中央區其餘 10 場的雪道與海拔</summary>
+<p class="note">由各雪場官網的詳細資料整理。各場之間部分纜車共用，請以全山公告的總數為準。</p>
+<div class="gridbox mini"><table aria-label="志賀中央區其餘十場"><thead><tr><th>雪場</th><th>雪道</th><th>海拔（m）</th><th>高低差</th></tr></thead><tbody><tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/nishitateyama-ski/">西館山</a></th><td>3 條</td><td>1,460–1,730</td><td>270m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/higashitateyama-ski/">東館山</a></th><td>2 條</td><td>1,540–1,970</td><td>430m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/tanne-ski/">Tanne 森</a></th><td>1 條</td><td>1,660–1,815</td><td>155m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/takamahara-ski/">高天原</a></th><td>1 條</td><td>1,670–1,900</td><td>230m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/terakoya-ski/">寺小屋</a></th><td>4 條</td><td>1,905–2,060</td><td>155m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/happo-bunadaira-ski/">發哺 Buna 平</a></th><td>1 條</td><td>1,330–1,570</td><td>240m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/giant-ski/">Giant</a></th><td>1 條</td><td>1,330–1,590</td><td>260m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/hasuike-ski/">蓮池</a></th><td>4 條</td><td>1,505–1,590</td><td>85m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/sunvalley-ski/">Sun Valley</a></th><td>3 條</td><td>1,415–1,585</td><td>170m</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/maruike-ski/">丸池</a></th><td>4 條</td><td>1,465–1,565</td><td>100m</td></tr>
+</tbody></table></div></details>
 </section>
-<section id="other"><h2>想換雪場，住哪裡方便？</h2>
+<section id="night"><div class="over">02　夜滑日曆</div><h2>這一趟能連滑七晚嗎？</h2>
+<p>志賀高原在一般週沒有固定開滿七晚的雪場，換場也補不齊週日、一、二。跨年時一之瀨家庭連開 10 晚，熊之湯連開 15 晚，三月下旬熊之湯還有一段連續 8 晚。</p>
+<div id="planner" hidden>
+<div class="datebox"><label for="start">第一晚</label><input type="date" id="start" min="2026-12-18" max="2027-03-25" aria-describedby="range">
+<button type="button" data-date="2026-12-24">跨年 12/24</button><button type="button" data-date="2027-03-20">春分 3/20</button><button type="button" data-date="">回到一般週</button></div>
+<p class="note" id="range">選 2026/12/18 至 2027/3/25 的任一天，往後看七晚。點下方單日可看當晚時間。</p>
+<div class="days" id="pick" role="group" aria-label="選擇星期或日期"></div>
+<p id="result" aria-live="polite"></p>
+</div>
+<div class="gridbox">
+<table class="week" aria-label="十座雪場一般週的夜滑時段"><thead><tr><th scope="col">雪場</th><th scope="col">一</th><th scope="col">二</th><th scope="col">三</th><th scope="col">四</th><th scope="col">五</th><th scope="col">六</th><th scope="col">日</th><th scope="col">夜滑時段</th></tr></thead>
+<tbody><tr data-id="jk" data-week="1111111"><th scope="row"><a href="https://jkokusai.co.jp/ski/gelande_course/nighter/">上越國際</a><small>17:00–21:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>17:00–21:00</td></tr>
+<tr data-id="ish" data-week="1111111"><th scope="row"><a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打丸山</a><small>16:00–20:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>16:00–20:00</td></tr>
+<tr data-id="iwa" data-week="1111111"><th scope="row"><a href="https://iwa-ppara.com/faq/">岩原</a><small>17:00–19:00<br>指定日到 20:00</small></th><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>17:00–19:00<br>指定日到 20:00</td></tr>
+<tr data-id="fam" data-week="0011110"><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-family-ski/">一之瀨家庭</a><small>18:30–21:00<br>3 月平日到 20:45</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td aria-label="未排夜滑">–</td><td>18:30–21:00<br>3 月平日到 20:45</td></tr>
+<tr data-id="bear" data-week="0000010"><th scope="row"><a href="https://www.kumanoyu.co.jp/lift/">熊之湯</a><small>18:30–21:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td aria-label="未排夜滑">–</td><td>18:30–21:00</td></tr>
+<tr data-id="yake" data-week="0000010"><th scope="row"><a href="https://www.shigakogen-ski.or.jp/nighter/">燒額山</a><small>18:00–20:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td aria-label="未排夜滑">–</td><td>18:00–20:00</td></tr>
+<tr data-id="taka" data-week="0000000"><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/takamahara-ski/">高天原</a><small>18:30–21:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td>18:30–21:00</td></tr>
+<tr data-id="sun" data-week="0000000"><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/sunvalley-ski/">Sun Valley</a><small>19:00–20:30</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td>19:00–20:30</td></tr>
+<tr data-id="kan" data-week="0000110"><th scope="row"><a href="https://www.kandatsu.com/price/">神立</a><small>18:00–翌日 02:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td aria-label="未排夜滑">–</td><td>18:00–翌日 02:00</td></tr>
+<tr data-id="mai" data-week="0000011"><th scope="row"><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a><small>15:30–19:00<br>週六、1/10 到 20:00</small></th><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td aria-label="未排夜滑">–</td><td class="on" aria-label="預定夜滑">✓</td><td class="on" aria-label="預定夜滑">✓</td><td>15:30–19:00<br>週六、1/10 到 20:00</td></tr>
+</tbody></table></div>
+<p class="note">✓ 預定夜滑　– 未排夜滑。一般週以 2027 年 1 月中至 2 月 27 日的非假日週為例，未計假日前夕及臨時加開。時間均為日本時間，凌晨結束歸在開滑日。表內時段的例外見下方。<a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html">日本假日日曆</a></p>
+<h3 class="sub">志賀高原｜五個夜滑雪場</h3>
+<div class="facts">
+<p><b>一之瀨家庭</b><span>12/24–1/2 每晚，之後到 3/21 的週三至週六，另加 1/10、3/21。第 2 雙人纜車 B 線 18:30–21:00，三月平日至 20:45。成人 ¥3,000。夜滑日山之內大勝軒另開 17:30–20:00。<a href="https://shigakogen.co.jp/snow-slope/ichinose-family-ski/">家庭場次</a> <a href="https://shigakogen.co.jp/lift-price/">中央區票價與餐廳</a></span></p>
+<p><b>熊之湯</b><span>12/19–1/2 每晚，1/9–3/13 每週六及 1/10，3/20–27 再連開八晚。第 1 雙人纜車 18:30–21:00，成人 ¥3,200。<a href="https://www.kumanoyu.co.jp/lift/">雪場日曆</a>把 3/20–27 標作「早朝＋夜滑」，<a href="https://www.shigakogen-ski.or.jp/nighter/">全區夜滑表</a>也逐日列為營業。</span></p>
+<p><b>燒額山</b><span>12/26 起至 3/20 的週六，另有 12/30–1/1、1/10、3/21。18:00–20:00，搭第 3 高速纜車滑 D2 東線 800 m。成人 ¥3,000，網路預購 ¥2,800。<a href="https://www.shigakogen-ski.or.jp/nighter/">全區日曆與票價</a></span></p>
+<p><b>高天原與 Sun Valley</b><span>兩場都只排 12/30–1/1。高天原第 2 三人纜車 18:30–21:00，Sun Valley 法坂第 1 四人纜車 19:00–20:30。各場成人 ¥2,500。<a href="https://shigakogen.co.jp/snow-slope/takamahara-ski/">高天原</a> <a href="https://shigakogen.co.jp/snow-slope/sunvalley-ski/">Sun Valley</a></span></p>
+</div>
+<p class="rankline"><strong>住哪裡會影響回程。</strong><a href="https://www.shigakogen.gr.jp/ski-info-jpn.html">志賀山內免費接駁車夜間停駛</a>，住一之瀨要去熊之湯，先問住宿方能否接送。部分雪場可能配合團體預約臨時開放散客，包場與未公告加開都不計入七晚。</p>
+<h3 class="sub">新潟｜每天夜滑、週末延長和三月變化</h3>
+<div class="facts">
+<p><b><a href="https://jkokusai.co.jp/ski/gelande_course/nighter/">上越國際</a></b><span>12/19–3/22 每晚 17:00–21:00，限 Mothers 區的長峰和飯店前。一般日票到 17:00，想繼續滑可買一日券＋或夜滑券 ¥1,500。</span></p>
+<p><b><a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打丸山</a></b><span>12/26–2/27 每晚，三月改週五、週六和日本假日前夕，16:00–20:00。最多 9 條、最長 3 km，部分纜車 19:50 收班。ハツカ石口只開到 2/27 的週六，平日走中央口。<a href="https://ishiuchi.or.jp/winter/price/">夜滑預購 ¥3,600、現場 ¥3,800</a>。</span></p>
+<p><b><a href="https://iwa-ppara.com/faq/">岩原</a></b><span>12/19–3/27 每晚 17:00–19:00，週六、12/29–1/2、1/10、3/21 延至 20:00。平常開第 1、2 雙人纜車，延長日加開第 3。<a href="https://iwa-ppara.com/price/">夜滑券 ¥1,500</a>。</span></p>
+<p><b><a href="https://www.kandatsu.com/price/">神立</a></b><span>12/18–3/27 週五、週六、日本假日前夕和 12/29–1/2，18:00–翌日 02:00。夜滑券 ¥4,900，四小時 ¥3,900。只開部分纜車，滑到凌晨要預先安排回程。</span></p>
+<p><b><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a></b><span>12/29–1/1 及 1/2–3/13 的週六日。15:30 開始，週六及 1/10 至 20:00，其餘至 19:00。最長 1.6 km，成人 ¥2,300。第 1 雙人纜車週六 18:30、週日 17:30 收班，晚到先查場內接駁。</span></p>
+<p><b><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a></b><span>新潟縣觀光資料列 12/18–3/21、17:00–20:30。資料列出期間與時段，未逐日確認，因此另列，沒有算進上表的七晚結果。</span></p>
+</div></section>
+<section id="ride"><div class="over">03　機場包車</div>
+<h2>雪天包車，幾點能到飯店？</h2>
+<p>若可自由選機場，兩地從羽田出發都較快。從名古屋中部國際機場出發，去一之瀨比去上越國際約少 1 小時 15 分。行程要接晚餐或夜滑時，建議看「持續降雪」那一欄。</p>
+<div class="datebox" id="driveform" hidden><label for="departure">實際發車時間</label><input id="departure" type="time" value="10:00" required><button id="reset" type="button">重設為 10:00</button><span class="note">日本時間，從機場上車後算起</span></div>
+<p class="note" id="departureInfo" aria-live="polite">抵達範例以 10:00 出發估算。入境、領雪具、等司機與裝車請另留時間。</p>
+<div class="gridbox drives"><table aria-label="機場包車冬季行車及抵達時間"><thead><tr><th>機場 → 飯店</th><th>一般冬季</th><th>持續降雪</th></tr></thead><tbody>
+<tr><th scope="row">羽田 → 上越國際<small>HND 出發</small></th><td data-label="一般冬季"><b>3 小時 30 分</b><b>至 4 小時</b><span data-eta="210,240">13:30–14:00 抵達</span></td><td data-label="持續降雪"><b>4 小時 15 分</b><b>至 5 小時 15 分</b><span data-eta="255,315">14:15–15:15 抵達</span></td></tr>
+<tr><th scope="row">羽田 → 一之瀨<small>HND 出發</small></th><td data-label="一般冬季"><b>5 小時</b><b>至 5 小時 30 分</b><span data-eta="300,330">15:00–15:30 抵達</span></td><td data-label="持續降雪"><b>6 小時 15 分</b><b>至 7 小時 15 分</b><span data-eta="375,435">16:15–17:15 抵達</span></td></tr>
+<tr><th scope="row">名古屋中部 → 一之瀨<small>NGO 出發</small></th><td data-label="一般冬季"><b>5 小時 45 分</b><b>至 6 小時 15 分</b><span data-eta="345,375">15:45–16:15 抵達</span></td><td data-label="持續降雪"><b>7 小時</b><b>至 8 小時</b><span data-eta="420,480">17:00–18:00 抵達</span></td></tr>
+<tr><th scope="row">名古屋中部 → 上越國際<small>NGO 出發</small></th><td data-label="一般冬季"><b>7 小時</b><b>至 7 小時 30 分</b><span data-eta="420,450">17:00–17:30 抵達</span></td><td data-label="持續降雪"><b>8 小時 15 分</b><b>至 9 小時 15 分</b><span data-eta="495,555">18:15–19:15 抵達</span></td></tr>
+
+</tbody></table></div>
+<p class="note">一般冬季指路面已清雪、車流順暢。持續降雪指道路仍可通行，有降速、除雪或短暫回堵。以上是安排行程用的預留時間，沒有即時交通資料，也沒有包含用餐、入住、換裝或租雪具。</p>
+<p class="rankline"><strong>大雪封路時，表格上限不適用。</strong>能見度差或路面結冰時，部分高速路段可能限速 50–80 km/h，除雪車作業也會讓車流放慢。若預防性封路、塞車或需繞行，請以包車司機確認的路況為準，首晚行程留彈性。</p>
+<div class="links"><a href="https://www.drivetraffic.jp/">高速公路即時路況</a> <a href="https://www.shigakogen.gr.jp/road_condition.html">志賀山路與封閉路段</a> <a href="https://www.c-nexco.co.jp/special/snow/point.html">雪天限速</a> <a href="https://www.c-nexco.co.jp/special/yobouteki/">預防性封路說明</a></div>
+<h3 class="sub">時間怎麼估？</h3>
+<p>先取 NEXCO 普通車的交流道間參考車程，加飯店公布的最後一段，再向上取整至 15 分鐘。下表公里數僅計高速段，點數字可查路線。包車實際走法依飯店位置、天氣與當日路況調整。</p>
+<div class="gridbox compare basis"><table aria-label="機場包車車程估算依據"><thead><tr><th>路線</th><th>高速段</th><th>下交流道後</th><th>休息</th><th>降雪另留</th></tr></thead><tbody>
+<tr><th scope="row">羽田 → 上越國際</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E7%A9%BA%E6%B8%AF%E4%B8%AD%E5%A4%AE&amp;arrivePlaceKana=%E5%A1%A9%E6%B2%A2%E7%9F%B3%E6%89%93">222.8 km・2 小時 48 分</a></td><td data-label="下交流道後">約 10 分</td><td data-label="休息">15 分</td><td data-label="降雪另留">60–120 分</td></tr>
+<tr><th scope="row">羽田 → 一之瀨</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E7%A9%BA%E6%B8%AF%E4%B8%AD%E5%A4%AE&amp;arrivePlaceKana=%E4%BF%A1%E5%B7%9E%E4%B8%AD%E9%87%8E">272.2 km・3 小時 19 分</a></td><td data-label="下交流道後">約 50 分</td><td data-label="休息">30 分</td><td data-label="降雪另留">90–150 分</td></tr>
+<tr><th scope="row">中部 → 一之瀨</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E3%82%BB%E3%83%B3%E3%83%88%E3%83%AC%E3%82%A2%E6%9D%B1&amp;arrivePlaceKana=%E4%BF%A1%E5%B7%9E%E4%B8%AD%E9%87%8E">337.8 km・4 小時 01 分</a></td><td data-label="下交流道後">約 50 分</td><td data-label="休息">30 分</td><td data-label="降雪另留">90–150 分</td></tr>
+<tr><th scope="row">中部 → 上越國際</th><td data-label="高速段"><a href="https://www.driveplaza.com/dp/SearchQuick?startPlaceKana=%E3%82%BB%E3%83%B3%E3%83%88%E3%83%AC%E3%82%A2%E6%9D%B1&amp;arrivePlaceKana=%E5%A1%A9%E6%B2%A2%E7%9F%B3%E6%89%93">526.0 km・5 小時 42 分</a></td><td data-label="下交流道後">約 10 分</td><td data-label="休息">45 分</td><td data-label="降雪另留">90–150 分</td></tr>
+</tbody></table></div>
+<p class="note">一般冬季在休息時間外加 15–45 分鐘，持續降雪則改用表中「降雪另留」的時間。山路較長的一之瀨和車程最長的中部到上越國際多留 30 分鐘。緩衝時間是本指南的規劃假設，非官方雪天平均或包車公司保證。</p>
+<div class="split guides">
+<article><h3>羽田 HND／名古屋中部 NGO</h3><p>羽田從空港中央交流道算起，中部從セントレア東算起。中部到上越國際採新東名、圈央道、關越道的路線範例。中部到一之瀨則走中央道、長野道與上信越道。</p></article>
+<article><h3>給司機的住宿地點</h3><p><a href="https://jkokusai.co.jp/access/">Hotel Green Plaza 上越</a> 由鹽澤石打交流道約 10 分鐘。<a href="https://www.shigakogen.jp/ichinose/access/">志賀 Hotel Ichinose</a> 從信州中野交流道走國道 292 號、蓮池往一之瀨約 50 分鐘。草津翻山路段冬季封閉。</p></article>
+</div></section>
+<section id="price"><div class="over">04　雪票比較</div><h2>日滑加夜滑，一個人要多少？</h2>
+<p>以下為成人一般雪季的日圓價格。上越國際買一日券＋是 <b>¥5,800</b>。一之瀨用中央區網路一日券加家庭夜滑是 <b>¥9,800</b>，改用全山網路一日券加夜滑為 <b>¥11,500</b>。</p>
+<div class="gridbox compare tickets"><table aria-label="成人一至三日票價"><thead><tr><th>票種</th><th>1 日</th><th>2 日</th><th>3 日</th><th>可用範圍和夜滑</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://jkokusai.co.jp/ski/lift/">上越國際／岩原</a></th><td data-label="1 日">¥5,500</td><td data-label="2 日">¥8,800</td><td data-label="3 日">¥11,500</td><td data-label="可用範圍和夜滑">一般券至最後一天 17:00</td></tr>
+<tr class="total"><th scope="row"><a href="https://iwa-ppara.com/price/">上越國際／岩原 ＋</a></th><td data-label="1 日">¥5,800</td><td data-label="2 日">¥9,200</td><td data-label="3 日">¥12,000</td><td data-label="可用範圍和夜滑">含最後一天夜滑</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/lift-price/">志賀中央區網購</a></th><td data-label="1 日">¥6,800</td><td data-label="2 日">—</td><td data-label="3 日">—</td><td data-label="可用範圍和夜滑">13 場，夜滑另購</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/lift-price/">志賀中央區現場</a></th><td data-label="1 日">¥7,500</td><td data-label="2 日">—</td><td data-label="3 日">—</td><td data-label="可用範圍和夜滑">13 場，夜滑另購</td></tr>
+<tr><th scope="row"><a href="https://shigakogen-ski.or.jp/ticket/online.html">志賀全山網購</a></th><td data-label="1 日">¥8,500</td><td data-label="2 日">¥16,500</td><td data-label="3 日">¥24,500</td><td data-label="可用範圍和夜滑">18 場，夜滑另購</td></tr>
+<tr><th scope="row"><a href="https://shigakogen-ski.or.jp/ticket/">志賀全山現場</a></th><td data-label="1 日">¥9,500</td><td data-label="2 日">¥18,500</td><td data-label="3 日">¥27,500</td><td data-label="可用範圍和夜滑">18 場，夜滑另購</td></tr>
+<tr><th scope="row"><a href="https://www.yuzawasnowlink.com/winter/">湯澤三山網購</a></th><td data-label="1 日">¥9,300</td><td data-label="2 日">¥17,500</td><td data-label="3 日">¥24,500</td><td data-label="可用範圍和夜滑">石打、GALA、湯澤高原</td></tr>
+<tr><th scope="row"><a href="https://www.yuzawasnowlink.com/winter/">湯澤三山現場</a></th><td data-label="1 日">¥10,300</td><td data-label="2 日">¥18,500</td><td data-label="3 日">¥26,500</td><td data-label="可用範圍和夜滑">同上，不含上越國際</td></tr>
+</tbody></table></div>
+<p class="note">「—」代表該票種的官網價目表未列多日價。中央區一般票價為 12/19–3/31。志賀全山網購多日券可在當季非連續使用。上越國際、岩原的共通券每日選一場，當天先到選定雪場換票。</p>
+<div class="facts">
+<p><b>下午才到</b><span>上越國際和岩原 13:00 起至夜滑結束 ¥4,500，只想滑晚上則 17:00 起 ¥1,500。志賀中央區四小時券 ¥6,400，夜滑另外買。石打丸山一日券按首刷起算 8.5 小時，11:00 刷進可用至 19:30。<a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打計時方式</a></span></p>
+<p><b>三山共通券</b><span><a href="https://www.yuzawasnowlink.com/winter/">Yuzawa Snow Link</a> 預定 12/24–3/22，官網標示三山共 45 條雪道。另有五日券網購 ¥38,500、現場 ¥42,500。GALA 南區本季停開，三山總數不代表當日可滑條數。</span></p>
+</div></section>
+<section id="other"><div class="over">05　湯澤周邊</div>
+<h2>如果想每天換場，住哪裡方便？</h2>
+<p>想滑完直接回房，住上越國際飯店前。想從不同雪場挑雪況、吃飯或泡溫泉，住越後湯澤站附近。從上越國際出發，可先搭<a href="https://jkokusai.co.jp/ski/access/">飯店接駁車</a>到上越國際滑雪場前站，車程約 10 分鐘，再搭上越線到越後湯澤，或預約直達岩原的車。下表列出上越國際以外的 9 個選擇，車程從越後湯澤站起算，未含等車。</p>
+<div class="gridbox compare nearby"><table aria-label="越後湯澤周邊九場規模和交通"><thead><tr><th>雪場</th><th>雪道</th><th>最長</th><th>海拔（m）</th><th>怎麼去</th><th>適合的行程</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10687.html">神立</a></th><td data-label="雪道">16 條</td><td data-label="最長">3.5 km</td><td data-label="海拔（m）">460–1,000</td><td data-label="怎麼去"><a href="https://www.kandatsu.com/access/">東口接駁約 7 分</a></td><td data-label="適合的行程"><a href="https://www.kandatsu.com/faq/">地形與公園</a>，週末滑到凌晨</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10691.html">湯澤高原</a></th><td data-label="雪道">8 條</td><td data-label="最長">5 km</td><td data-label="海拔（m）">370–1,170</td><td data-label="怎麼去"><a href="https://www.yuzawakogen.com/winter/">步行約 8 分</a></td><td data-label="適合的行程"><a href="https://www.yuzawakogen.com/winter/gelaende/">全景長線</a>，住溫泉街方便</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10693.html">石打丸山</a></th><td data-label="雪道">23 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">256–920</td><td data-label="怎麼去"><a href="https://ishiuchi.or.jp/winter/access/">接駁約 10 分</a></td><td data-label="適合的行程"><a href="https://ishiuchi.or.jp/winter/ski/lift-course/">白天跨區</a>，夜滑最長 3 km</td></tr>
+<tr><th scope="row"><a href="https://gala.co.jp/winter/gelande/">GALA 湯澤</a></th><td data-label="雪道">16 條*</td><td data-label="最長">2.5 km</td><td data-label="海拔（m）">358–1,181</td><td data-label="怎麼去"><a href="https://gala.co.jp/winter/">接駁約 10 分</a></td><td data-label="適合的行程">冬季可直接到 GALA 站，免轉接駁</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10683.html">湯澤中里</a></th><td data-label="雪道">16 條</td><td data-label="最長">2 km</td><td data-label="海拔（m）">458–702</td><td data-label="怎麼去"><a href="https://www.yuzawa-nakazato.com/winter/access/">區間車約 10 分</a></td><td data-label="適合的行程">越後中里站旁，<a href="https://www.yuzawa-nakazato.com/winter/gerende/course/">親子與樹林區</a></td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10690.html">岩原</a></th><td data-label="雪道">20 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">400–985</td><td data-label="怎麼去"><a href="https://iwa-ppara.com/access/">東口接駁約 10–15 分</a></td><td data-label="適合的行程"><a href="https://iwa-ppara.com/gelande/">寬坡練習</a>，可用上越共通票</td></tr>
+<tr><th scope="row"><a href="https://www.princehotels.co.jp/ski/winter/">神樂</a></th><td data-label="雪道">30 條*</td><td data-label="最長">6 km</td><td data-label="海拔（m）">620–1,845</td><td data-label="怎麼去"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">巴士至三俣約 18 分</a></td><td data-label="適合的行程">高海拔、雪季長，從三俣進場</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10694.html">舞子</a></th><td data-label="雪道">26 條</td><td data-label="最長">6 km</td><td data-label="海拔（m）">260–920</td><td data-label="怎麼去"><a href="https://www.maiko-resort.com/winter/access.html">接駁約 20–30 分</a></td><td data-label="適合的行程"><a href="https://www.maiko-resort.com/winter/gelande.html">長距離滑行</a>，週末可接夜滑</td></tr>
+<tr><th scope="row"><a href="https://niigata-kankou.or.jp/ski/detail_10680.html">苗場</a></th><td data-label="雪道">24 條</td><td data-label="最長">4 km</td><td data-label="海拔（m）">900–1,789</td><td data-label="怎麼去"><a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">急行巴士約 37 分</a></td><td data-label="適合的行程">飯店前雪場，晚滑先確認回程</td></tr>
+</tbody></table></div>
+<p class="note">* GALA 常態 16 條含本季停開的南區 4 條，其餘北區 6、中央 5、下山 1 條最多合計 12 條。神樂的雪道數採營運方 Prince 列的 30 條，<a href="https://niigata-kankou.or.jp/ski/detail_10682.html">新潟縣觀光資料</a>列 32 條。海拔均為各場範圍。日間規模不等於夜間開放範圍。</p>
+<h3 class="sub">跨場交通與回程</h3>
 <ul class="routes">
-<li><strong>住上越國際，白天去岩原。</strong>免費接駁需在前一天 17:00 前預約。上越國際滑雪場前站 09:10 出發，09:44 到岩原中腹。回程末班 16:10 出發、16:44 到站，想留在岩原夜滑要另找回程。共通票按日選場。<a href="https://iwa-ppara.com/access/">查接駁與預約</a></li>
-<li><strong>住越後湯澤站附近，方便每天換場。</strong>從車站出發，<a href="https://www.kandatsu.com/access/">神立</a>約 7 分鐘、<a href="https://ishiuchi.or.jp/winter/access/">石打丸山</a>約 10 分鐘、<a href="https://www.maiko-resort.com/winter/access.html">舞子</a>約 20–30 分鐘。各場夜滑結束時間和回程車班不一定配合，尤其神立滑到凌晨要先安排交通。</li>
-<li><strong>想買三山共通券。</strong>石打丸山、GALA 湯澤與湯澤高原共 45 條雪道，成人網路預購一日 ¥9,300、二日 ¥17,500、三日 ¥24,500。本季 GALA 南區停開，往返湯澤高原要搭接駁車。石打丸山與 GALA 之間則需確認連絡纜車有無開放。<a href="https://www.yuzawasnowlink.com/winter/">查三山票價與連絡方式</a></li>
-<li><strong>其他一日選擇。</strong>到<a href="https://www.yuzawa-nakazato.com/winter/access/">湯澤中里</a>可搭 JR 到越後中里站，車程約 10 分鐘。往神樂三俣可搭巴士約 18 分鐘，往苗場雪場搭急行巴士約 37 分鐘。<a href="https://www.minamiechigo.co.jp/">查南越後交通巴士</a></li>
+<li><strong>上越國際 ⇄ 岩原</strong>免費直達車需在前一天 17:00 前向 Hotel Green Plaza 上越預約（日本國內 025-782-1030）。上越國際滑雪場前站 09:10、15:30 出發，09:44、16:05 到岩原中腹。回程 09:45、16:10 從中腹出發，10:30、16:44 抵站。<b>末班在夜滑前就走了。</b><a href="https://iwa-ppara.com/access/">接駁與預約資訊</a></li>
+<li><strong>越後湯澤站 ⇄ 岩原</strong>平日從岩原中腹回東口的定期車末班 17:30，假日班表末班 18:20。想滑到關場需另找回程。<a href="https://iwa-ppara.com/access/">查平日與假日班表</a></li>
+<li><strong>石打丸山 ⇄ GALA ⇄ 湯澤高原</strong>石打與 GALA 間先查連絡纜車，停駛時可改接駁。GALA 與湯澤高原本季需搭接駁車。已買單場一日券可向指定窗口查詢加 ¥3,000 升級的條件。<a href="https://www.yuzawasnowlink.com/winter/">三山連絡與升級</a></li>
+<li><strong>越後湯澤站 ⇄ 神樂、苗場</strong>平日班表範例為 08:40 出發，08:58 到神樂三俣，09:17 到苗場雪場、09:25 到苗場王子飯店。普通車停靠站不同，假日另查。<a href="https://www.minamiechigo.co.jp/">南越後交通</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">冬季平日班表 PDF</a></li>
 </ul></section>
-<footer>資料整理於 2026 年 12 月 16 日，適用 2026–27 雪季。本文列出預定班表，積雪與強風可能影響營業。上越國際已公告因少雪延後開場，12 月 19 日後的實際開放情況請查<a href="https://jkokusai.co.jp/ski/news/">最新公告</a>。價格皆為日圓。</footer>
+<footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　資料核對於 2026 年 12 月 16 日。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
 </main>
 <script>
-const pick=document.getElementById('pick'), note=document.getElementById('result'), table=document.querySelector('.week');
-const buttons=Array.from(pick.querySelectorAll('button'));
-function setDay(i){
-  buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
-  const found=[];
-  for(const row of table.rows){
-    Array.from(row.cells).forEach((c,k)=>c.classList.toggle('active',i>0&&k===i));
-    const hit=i>0&&row.cells[i].classList.contains('on');
-    row.classList.toggle('hit',hit);
-    if(hit) found.push(row.querySelector('a').textContent);
-  }
-  note.textContent=i ? '週'+buttons[i].textContent+'有 '+found.length+' 個選擇，包括'+found.join('、')+'。' : '一般週每天可滑的有上越國際、石打丸山和岩原。';
+const first=document.getElementById('start'),pick=document.getElementById('pick'),note=document.getElementById('result');
+const grid=document.querySelector('.week'), rows=Array.from(grid.tBodies[0].rows), week='一二三四五六日';
+const shiga={"bear":["2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-09","2027-01-10","2027-01-16","2027-01-23","2027-01-30","2027-02-06","2027-02-13","2027-02-20","2027-02-27","2027-03-06","2027-03-13","2027-03-20","2027-03-21","2027-03-22","2027-03-23","2027-03-24","2027-03-25","2027-03-26","2027-03-27"],"yake":["2026-12-26","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-09","2027-01-10","2027-01-16","2027-01-23","2027-01-30","2027-02-06","2027-02-13","2027-02-20","2027-02-27","2027-03-06","2027-03-13","2027-03-20","2027-03-21"],"fam":["2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-06","2027-01-07","2027-01-08","2027-01-09","2027-01-10","2027-01-13","2027-01-14","2027-01-15","2027-01-16","2027-01-20","2027-01-21","2027-01-22","2027-01-23","2027-01-27","2027-01-28","2027-01-29","2027-01-30","2027-02-03","2027-02-04","2027-02-05","2027-02-06","2027-02-10","2027-02-11","2027-02-12","2027-02-13","2027-02-17","2027-02-18","2027-02-19","2027-02-20","2027-02-24","2027-02-25","2027-02-26","2027-02-27","2027-03-03","2027-03-04","2027-03-05","2027-03-06","2027-03-10","2027-03-11","2027-03-12","2027-03-13","2027-03-17","2027-03-18","2027-03-19","2027-03-20","2027-03-21"],"taka":["2026-12-30","2026-12-31","2027-01-01"],"sun":["2026-12-30","2026-12-31","2027-01-01"]};
+const buttons=Array.from({length:8},(_,i)=>{
+ const btn=document.createElement('button');
+ btn.type='button';
+ btn.addEventListener('click',()=>choose(i));
+ pick.append(btn);
+ return btn;
+});
+let dates=[];
+function available(id,date){
+ const v=date.iso, day=date.day, between=(a,b)=>v>=a&&v<=b;
+ const eve=['2027-01-10','2027-02-10','2027-02-22','2027-03-21'].includes(v);
+ if(shiga[id])return shiga[id].includes(v);
+ if(id==='jk')return between('2026-12-19','2027-03-22');
+ if(id==='iwa')return between('2026-12-19','2027-03-27');
+ if(id==='ish')return between('2026-12-26','2027-02-27')||(v.startsWith('2027-03')&&([5,6].includes(day)||eve));
+ if(id==='kan')return between('2026-12-18','2027-03-27')&&([5,6].includes(day)||eve||between('2026-12-29','2027-01-02'));
+ if(id==='mai')return between('2026-12-29','2027-01-01')||(between('2027-01-02','2027-03-13')&&day>=6);
+ return false;
 }
-buttons.forEach((b,k)=>b.addEventListener('click',()=>setDay(k)));
-pick.hidden=false;setDay(0);
+function time(row,d){
+ const id=row.dataset.id;
+ if(id==='fam'&&d.iso.startsWith('2027-03')&&d.day<6)return '18:30–20:45';
+ if(id==='iwa'&&(d.day===6||(d.iso>='2026-12-29'&&d.iso<='2027-01-02')||['2027-01-10','2027-03-21'].includes(d.iso)))return '17:00–20:00';
+ if(id==='mai'&&(d.day===6||d.iso==='2027-01-10'))return '15:30–20:00';
+ return row.cells[8].firstChild.textContent;
+}
+function choose(i){
+
+ buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+ for(const r of grid.rows)Array.from(r.cells).forEach((cell,k)=>cell.classList.toggle('active',i>0&&i===k));
+ const found=[];
+ for(const r of rows){
+  const count=Array.from(r.querySelectorAll('td.on')).length;
+  const hit=i ? r.cells[i].classList.contains('on') : count===7;
+  r.classList.toggle('hit',hit);
+  if(hit)found.push(r.querySelector('a').textContent+(i?' '+time(r,dates[i-1]):''));
+ }
+ const span=dates[0].iso?dates[0].label+' 至 '+dates[6].label:'一般週';
+ const prefix=i?dates[i-1].long+'有 '+found.length+' 場預定夜滑':span+'，'+found.length+' 場排滿七晚';
+ note.textContent=prefix+(found.length?'，包括'+found.join('、'):'')+'。';
+}
+function refresh(){
+ const dated=!!first.value;
+ if(!first.validity.valid){note.textContent='請選擇 2026/12/18 至 2027/3/25 的有效日期。';grid.parentElement.hidden=true;pick.hidden=true;return}
+ grid.parentElement.hidden=false;pick.hidden=false;
+ buttons[0].textContent=dated?'七晚':'整週';
+ dates=Array.from({length:7},(_,k)=>{
+  const d=dated?new Date(first.valueAsNumber+k*86400000):null;
+  const day=d?(d.getUTCDay()||7):k+1, iso=d?d.toISOString().slice(0,10):'';
+  const label=d?(d.getUTCMonth()+1)+'/'+d.getUTCDate():'';
+  const long=(label?label+' ':'')+'週'+week[day-1];
+  const h=grid.tHead.rows[0].cells[k+1];
+  h.replaceChildren();
+  if(label){
+   const tag=document.createElement('span');
+   tag.textContent=d.getUTCDate()+'日';
+   h.append(tag,document.createElement('br'));
+  }
+  h.append(week[day-1]);
+  h.setAttribute('aria-label',long);
+  buttons[k+1].textContent=dated?label:week[day-1];
+  buttons[k+1].setAttribute('aria-label',long);
+  return {day,iso,label,long};
+ });
+ grid.setAttribute('aria-label',(dated?dates[0].label+' 起七晚':'一般週')+'的預定夜滑時段');
+ for(const row of rows){
+  dates.forEach((d,k)=>{
+   const yes=dated?available(row.dataset.id,d):row.dataset.week[k]==='1';
+   const cell=row.cells[k+1];
+   cell.classList.toggle('on',yes);
+   cell.textContent=yes?'✓':'–';
+   cell.title=d.long+' '+(yes?time(row,d):'未排夜滑');
+   cell.setAttribute('aria-label',cell.title);
+  });
+ }
+ choose(0);
+}
+first.addEventListener('change',refresh);
+document.querySelectorAll('[data-date]').forEach(b=>b.addEventListener('click',()=>{first.value=b.dataset.date;refresh()}));
+refresh();
+document.getElementById('planner').hidden=false;
+let folded=[];
+window.addEventListener('beforeprint',()=>{folded=Array.from(document.querySelectorAll('details:not([open])'));folded.forEach(x=>x.open=true)});
+window.addEventListener('afterprint',()=>folded.forEach(x=>x.open=false));
+const departure=document.getElementById('departure'),msg=document.getElementById('departureInfo');
+const driveCells=Array.from(document.querySelectorAll('[data-eta]'));
+function clock(t){
+ const two=n=>String(n).padStart(2,'0');
+ return (t>=1440?'翌日 ':'')+two(Math.floor(t/60)%24)+':'+two(t%60);
+}
+function updateDrives(){
+ const valid=departure.validity.valid&&Number.isFinite(departure.valueAsNumber);
+ msg.textContent=valid?'以 '+departure.value+' 發車估算抵達時間。入境、領雪具、等司機與裝車請另留時間。':'請輸入有效的發車時間。';
+ const mins=departure.valueAsNumber/60000;
+ for(const el of driveCells){
+  const [lo,hi]=el.dataset.eta.split(',').map(Number);
+  el.textContent=valid?clock(mins+lo)+'–'+clock(mins+hi)+' 抵達':'';
+ }
+}
+departure.addEventListener('input',updateDrives);
+document.getElementById('reset').addEventListener('click',()=>{departure.value='10:00';updateDrives()});
+document.getElementById('driveform').hidden=false;
+updateDrives();
 </script>
 </body></html>

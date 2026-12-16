@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-m/Lt4YFIBtKdkZWPOrCaAmJP0BmZIhXtf06nJjKZf04='; script-src 'sha256-e7P1lbBhrpzH+cBwNo7roPImlbbCWST5NI78/dHD0ig='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>志賀高原 × 上越國際｜2026–27 雪季交通與夜滑指南</title>
+<style>
+:root{color-scheme:light;--navy:#102e46;--teal:#006963;--line:#cfdee4;--mist:#edf4f7;--gray:#476073;--sky:#97efe3}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f8fa;color:var(--navy);font:1rem/1.68 system-ui,"Microsoft JhengHei","PingFang TC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:#006960;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#b53c12}
+a:focus-visible,button:focus-visible{outline:3px solid #f88a43;outline-offset:3px}
+header{background:#102844;color:white;position:relative;isolation:isolate;overflow:hidden}
+.wrap,main{margin:auto;width:min(1080px,91%)}
+.wrap{padding:42px 0 52px}
+header svg{position:absolute;right:0;bottom:0;height:100%;width:min(61%,680px);z-index:-1}
+.flag{display:flex;gap:12px;align-items:center;color:var(--sky);font-weight:700;letter-spacing:.12em;font-size:.88rem}
+.flag:before{content:'';width:30px;height:3px;background:#ffad72}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2rem,4.4vw,3.35rem);letter-spacing:.015em;line-height:1.27;margin:18px 0}
+h1 i{font-weight:400;font-style:normal;color:#ffbc88}
+header p{max-width:46%;color:#e1f1fb;font-size:1.05rem}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:25px}
+nav a{color:white;font-weight:600;text-decoration-color:#7eddd1}
+nav a:hover{color:#ffc193}
+main{padding:0 0 26px}
+section{margin:34px 0 42px;scroll-margin-top:10px}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.4;margin-bottom:7px;letter-spacing:.02em}
+h3{font-size:1.16rem;margin-bottom:6px}
+small,.note{font-size:.91rem;color:var(--gray)}
+.note{margin-top:10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.choice{border-top:4px solid var(--teal);padding:16px 20px 18px;background:white;border-radius:3px 3px 12px 12px;box-shadow:0 3px 12px #3458790a}
+.choice+article{border-color:#4671b4}
+.choice h2{font-size:1.24rem}
+.choice p+p{margin-top:9px}
+.choice em{font-style:normal;font-size:1.04rem;font-weight:bold;color:var(--teal)}
+.days{display:flex;gap:5px;flex-wrap:wrap;margin:14px 0 12px}
+button{font:inherit;border:1px solid #bdd1d9;min-width:44px;min-height:42px;border-radius:7px;background:white;color:var(--navy);cursor:pointer;padding:5px 15px}
+button:hover{border-color:#00776b}
+button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+[hidden]{display:none!important}
+#result{color:var(--teal);font-weight:700;margin-bottom:12px}
+.gridbox{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white}
+table{border-spacing:0;width:100%;text-align:left}
+th,td{padding:12px 14px;border-bottom:1px solid #dbe6ea}
+tbody tr:last-child>*{border:0}
+th{font-weight:700}
+thead th{color:#365267;font-size:.9rem;background:#e5eef3}
+.week{text-align:center;table-layout:fixed}
+.week :is(th,td){padding:11px 4px}
+.week tr>*:first-child{width:19%;text-align:left;padding-left:15px}
+.week tr>*:last-child{width:24%}
+.week td:not(:last-child){color:#8e9fad}
+.week td.on{color:var(--teal);background-color:#e6f7f4;font-size:1.1rem;font-weight:800}
+.week td.active,.week th.active{box-shadow:inset 2px 0 #087e73,inset -2px 0 #087e73}
+.week tr.hit th{background:#ecfaf7}
+.week a{display:inline-block}
+.week small{display:none}
+.rankline{margin-top:1em;border-left:3px solid #ed9156;padding-left:14px}
+.travel{margin-top:16px}
+.travel th{width:24%}
+.travel td:nth-child(2){width:23%;font-weight:700;color:var(--teal);white-space:nowrap}
+.links{margin-top:9px;display:flex;gap:8px 18px;flex-wrap:wrap;font-size:.94rem}
+.routes{padding:0;margin:12px 0 0;list-style:none}
+.routes li{background:white;padding:16px 20px;border-left:3px solid #9bb7c8}
+.routes li+li{margin-top:9px}
+.routes strong{color:#163954;margin-right:.45em}
+footer{border-top:1px solid var(--line);padding-top:17px;font-size:.92rem;color:var(--gray)}
+@media(max-width:760px){
+.wrap,main{width:min(92%,640px)}
+.wrap{padding:27px 0 188px}
+header svg{width:100%;height:174px}
+header p{font-size:1rem;max-width:34em}
+h1{margin:12px 0}
+nav{margin-top:16px}
+section{margin:24px 0 30px}
+.split{grid-template-columns:1fr;gap:12px}
+.choice,.routes li{padding:14px}
+.week tr>*:first-child{width:34%;padding-left:9px}
+.week tr>*:last-child{display:none}
+.week small{display:block;font-size:.82rem;font-weight:500;line-height:1.35;margin-top:4px}
+.week :is(th,td){padding:10px 1px}
+.week th{font-size:.94rem}
+.days{display:grid;grid-template-columns:1.7fr repeat(7,1fr);gap:3px}
+button{padding:3px 0;min-width:0;font-size:.97rem}
+.travel thead{display:none}
+.travel tbody,.travel th,.travel td{display:block;width:auto;border:none;padding:0}
+.travel tr{display:grid;grid-template-columns:1fr auto;padding:13px 12px;gap:2px 5px}
+.travel tr+tr{border-top:1px solid var(--line)}
+.travel td:nth-child(2){width:auto;font-size:.95rem}
+.travel td:last-child{grid-column:1/-1;color:#3b5568}
+}
+@media(max-width:370px){.travel tr{grid-template-columns:1fr}.week small{font-size:.76rem}.week tr>*:first-child{padding-left:5px}}
+@media print{
+@page{size:A4;margin:14mm}
+body{background:white;font-size:10.8pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.wrap,main{width:100%;max-width:none}
+header .wrap{padding:15px 12px}
+header svg{width:50%;height:100%}
+h1{font-size:25pt;margin:10px 0}
+header p{max-width:54%;font-size:10pt}
+nav,.days,#result{display:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+section{margin:15px 0 20px}
+h2{font-size:15pt}
+.choice{padding:11px 12px}
+.choice h2{font-size:12.5pt}
+#ride{break-before:page}
+.week tr>*:first-child{width:21%}
+.week tr>*:last-child{width:27%;display:table-cell}
+.week small{display:none}
+.week :is(th,td){padding:6px 3px}
+.week td.active,.week th.active{box-shadow:none}
+.routes li{padding:8px 11px}
+footer,.links,.note{font-size:9pt}
+tr,li,article{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 700 360" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x1="0" x2="0" y2="1"><stop stop-color="#102844"/><stop offset=".56" stop-color="#276289"/><stop offset="1" stop-color="#8ec3cc"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#102844"/><stop offset=".58" stop-color="#102844" stop-opacity="0"/></linearGradient>
+<g id="fir"><path d="M0 0l-4 12h2l-5 10h3l-6 11h20L4 22h3L2 12h2Z"/></g>
+<g id="cab"><path d="M0 0v15h-6v7" stroke="#0b2039" stroke-width="3" fill="none"/><rect x="-25" y="20" width="38" height="31" rx="9" fill="#f78c57" stroke="#0d2c42" stroke-width="3"/><path d="M-20 26H8v13h-28Z" fill="#ffe1a4"/><path d="M-6 25v15M-18 52H6" stroke="#0d2c42" stroke-width="3"/></g>
+</defs>
+<rect width="700" height="360" fill="url(#sky)"/>
+<circle cx="486" cy="100" r="58" fill="#ffd2a7"/><circle cx="486" cy="100" r="72" fill="#ffe0c1" opacity=".07"/>
+<circle cx="0" cy="10" r="1.8" fill="white" opacity=".76"/><circle cx="269" cy="81" r="1" fill="white" opacity=".76"/><circle cx="538" cy="152" r="1" fill="white" opacity=".76"/><circle cx="109" cy="80" r="1" fill="white" opacity=".76"/><circle cx="378" cy="151" r="1.8" fill="white" opacity=".76"/><circle cx="647" cy="79" r="1" fill="white" opacity=".76"/><circle cx="218" cy="150" r="1" fill="white" opacity=".76"/><circle cx="487" cy="78" r="1" fill="white" opacity=".76"/><circle cx="58" cy="149" r="1.8" fill="white" opacity=".76"/><circle cx="327" cy="77" r="1" fill="white" opacity=".76"/><circle cx="596" cy="148" r="1" fill="white" opacity=".76"/><circle cx="167" cy="76" r="1" fill="white" opacity=".76"/><circle cx="436" cy="147" r="1.8" fill="white" opacity=".76"/><circle cx="7" cy="75" r="1" fill="white" opacity=".76"/><circle cx="276" cy="146" r="1" fill="white" opacity=".76"/><circle cx="545" cy="74" r="1" fill="white" opacity=".76"/><circle cx="116" cy="145" r="1.8" fill="white" opacity=".76"/><circle cx="385" cy="73" r="1" fill="white" opacity=".76"/><circle cx="654" cy="144" r="1" fill="white" opacity=".76"/><circle cx="225" cy="72" r="1" fill="white" opacity=".76"/><circle cx="494" cy="143" r="1.8" fill="white" opacity=".76"/><circle cx="65" cy="71" r="1" fill="white" opacity=".76"/><circle cx="334" cy="142" r="1" fill="white" opacity=".76"/><circle cx="603" cy="70" r="1" fill="white" opacity=".76"/><circle cx="174" cy="141" r="1.8" fill="white" opacity=".76"/><circle cx="443" cy="69" r="1" fill="white" opacity=".76"/><circle cx="14" cy="140" r="1" fill="white" opacity=".76"/><circle cx="283" cy="68" r="1" fill="white" opacity=".76"/><circle cx="552" cy="139" r="1.8" fill="white" opacity=".76"/><circle cx="123" cy="67" r="1" fill="white" opacity=".76"/><circle cx="392" cy="138" r="1" fill="white" opacity=".76"/><circle cx="661" cy="66" r="1" fill="white" opacity=".76"/><circle cx="232" cy="137" r="1.8" fill="white" opacity=".76"/><circle cx="501" cy="65" r="1" fill="white" opacity=".76"/><circle cx="72" cy="136" r="1" fill="white" opacity=".76"/><circle cx="341" cy="64" r="1" fill="white" opacity=".76"/><circle cx="610" cy="135" r="1.8" fill="white" opacity=".76"/><circle cx="181" cy="63" r="1" fill="white" opacity=".76"/><circle cx="450" cy="134" r="1" fill="white" opacity=".76"/><circle cx="21" cy="62" r="1" fill="white" opacity=".76"/><circle cx="290" cy="133" r="1.8" fill="white" opacity=".76"/><circle cx="559" cy="61" r="1" fill="white" opacity=".76"/><circle cx="130" cy="132" r="1" fill="white" opacity=".76"/><circle cx="399" cy="60" r="1" fill="white" opacity=".76"/>
+<path fill="#80adc6" d="M0 285L170 158 221 188 314 100 388 172 446 132 544 216 605 141 722 236V360H0Z"/>
+<path fill="#edf9fd" d="M130 211L202 166 224 185 313 98 387 171 353 157 330 160 307 130 286 178 279 158 219 218 203 198Z"/>
+<path fill="#39799d" d="M167 300L319 204 374 212 477 139 543 186 574 179 654 112 720 146V370H0Z"/>
+<path fill="#bdddec" d="M407 190L477 139 543 186 506 170 513 190 473 162 468 175 457 169ZM569 185L654 112 700 137V160L666 144 641 159 652 132 620 164 623 148Z"/>
+<path d="M0 245Q250 192 415 283L700 164V360H0Z" fill="#195076"/>
+<path d="M0 360Q340 330 700 202V360Z" fill="#ceeaf3"/>
+<path d="M700 232Q535 255 503 310T217 360H700Z" fill="#7cb9d1"/>
+<path d="M700 239Q601 251 568 292T424 360" fill="none" stroke="#eef9fe" stroke-width="3"/>
+<use href="#fir" transform="translate(60,316.136) scale(0.52)" fill="#19496a"/><use href="#fir" transform="translate(76,311.61376) scale(0.6533333333333333)" fill="#103656"/><use href="#fir" transform="translate(92,306.96864) scale(0.7866666666666666)" fill="#19496a"/><use href="#fir" transform="translate(108,302.20064) scale(0.92)" fill="#19496a"/><use href="#fir" transform="translate(124,297.30976) scale(1.0533333333333332)" fill="#103656"/><use href="#fir" transform="translate(140,292.296) scale(0.5866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(156,311.15936) scale(0.72)" fill="#19496a"/><use href="#fir" transform="translate(172,305.89984) scale(0.8533333333333333)" fill="#103656"/><use href="#fir" transform="translate(188,300.51744) scale(0.9866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(204,295.01216) scale(0.52)" fill="#19496a"/><use href="#fir" transform="translate(220,289.384) scale(0.6533333333333333)" fill="#103656"/><use href="#fir" transform="translate(236,283.63296) scale(0.7866666666666666)" fill="#19496a"/><use href="#fir" transform="translate(252,301.75904) scale(0.92)" fill="#19496a"/><use href="#fir" transform="translate(268,295.76224) scale(1.0533333333333332)" fill="#103656"/><use href="#fir" transform="translate(284,289.64256) scale(0.5866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(300,283.4) scale(0.72)" fill="#19496a"/><use href="#fir" transform="translate(316,277.03456) scale(0.8533333333333333)" fill="#103656"/><use href="#fir" transform="translate(332,270.54624) scale(0.9866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(348,287.93504) scale(0.52)" fill="#19496a"/><use href="#fir" transform="translate(364,281.20096) scale(0.6533333333333333)" fill="#103656"/><use href="#fir" transform="translate(380,274.344) scale(0.7866666666666666)" fill="#19496a"/><use href="#fir" transform="translate(396,267.36415999999997) scale(0.92)" fill="#19496a"/><use href="#fir" transform="translate(412,260.26144) scale(1.0533333333333332)" fill="#103656"/><use href="#fir" transform="translate(428,253.03584) scale(0.5866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(444,269.68736) scale(0.72)" fill="#19496a"/><use href="#fir" transform="translate(460,262.216) scale(0.8533333333333333)" fill="#103656"/><use href="#fir" transform="translate(476,254.62176) scale(0.9866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(492,246.90463999999997) scale(0.52)" fill="#19496a"/><use href="#fir" transform="translate(508,239.06464) scale(0.6533333333333333)" fill="#103656"/><use href="#fir" transform="translate(524,231.10176) scale(0.7866666666666666)" fill="#19496a"/><use href="#fir" transform="translate(540,247.016) scale(0.92)" fill="#19496a"/><use href="#fir" transform="translate(556,238.80736000000002) scale(1.0533333333333332)" fill="#103656"/><use href="#fir" transform="translate(572,230.47584) scale(0.5866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(588,222.02143999999998) scale(0.72)" fill="#19496a"/><use href="#fir" transform="translate(604,213.44416) scale(0.8533333333333333)" fill="#103656"/><use href="#fir" transform="translate(620,204.744) scale(0.9866666666666667)" fill="#19496a"/><use href="#fir" transform="translate(636,219.92095999999998) scale(0.52)" fill="#19496a"/><use href="#fir" transform="translate(652,210.97503999999998) scale(0.6533333333333333)" fill="#103656"/><use href="#fir" transform="translate(668,201.90624) scale(0.7866666666666666)" fill="#19496a"/><use href="#fir" transform="translate(684,192.71456) scale(0.92)" fill="#19496a"/><use href="#fir" transform="translate(700,183.39999999999998) scale(1.0533333333333332)" fill="#103656"/><use href="#fir" transform="translate(716,173.96256) scale(0.5866666666666667)" fill="#19496a"/>
+<path d="M150 224Q456 160 710 19" fill="none" stroke="#0a223b" stroke-width="2.5"/>
+<use href="#cab" transform="translate(554 98) scale(1.1)"/><use href="#cab" transform="translate(361 168) scale(.68)"/>
+<path d="M0 268Q201 244 416 360H0ZM700 306L534 360H700Z" fill="#0c2b47"/>
+<use href="#fir" transform="translate(567,344) scale(0.7)" fill="#0c2b47"/><use href="#fir" transform="translate(579,325.6) scale(1.27)" fill="#0c2b47"/><use href="#fir" transform="translate(591,307.2) scale(1.8399999999999999)" fill="#0c2b47"/><use href="#fir" transform="translate(603,288.8) scale(2.41)" fill="#0c2b47"/><use href="#fir" transform="translate(615,330.4) scale(0.7)" fill="#0c2b47"/><use href="#fir" transform="translate(627,312) scale(1.27)" fill="#0c2b47"/><use href="#fir" transform="translate(639,293.6) scale(1.8399999999999999)" fill="#0c2b47"/><use href="#fir" transform="translate(651,275.2) scale(2.41)" fill="#0c2b47"/><use href="#fir" transform="translate(663,316.8) scale(0.7)" fill="#0c2b47"/><use href="#fir" transform="translate(675,298.4) scale(1.27)" fill="#0c2b47"/><use href="#fir" transform="translate(687,280) scale(1.8399999999999999)" fill="#0c2b47"/><use href="#fir" transform="translate(699,261.6) scale(2.41)" fill="#0c2b47"/><use href="#fir" transform="translate(711,303.2) scale(0.7)" fill="#0c2b47"/>
+<rect width="700" height="360" fill="url(#fade)"/>
+</svg>
+<div class="wrap">
+<div class="flag">日本滑雪指南　2026 / 27</div>
+<h1>志賀高原 <i>×</i> 上越國際</h1>
+<p>想每天滑到晚上九點，還是白天多滑幾座山？<br>比較交通和夜滑時間，選出適合的住宿地點。</p>
+<nav aria-label="章節"><a href="#night">夜滑週表</a><a href="#ride">機場交通</a><a href="#other">湯澤換場</a></nav>
+</div></header><main>
+<section class="split" aria-label="住宿比較">
+<article class="choice"><h2>想天天夜滑，住上越國際</h2>
+<p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>，最長可滑 6 公里。夜間開放長峰與飯店前兩區。住在雪場旁，滑完方便回房。</p>
+<p>成人一日券 ¥5,500，含夜滑的「一日券＋」¥5,800。只滑夜場 ¥1,500。</p>
+<div class="links"><a href="https://niigata-kankou.or.jp/spot/detail_10698.html">雪場規模</a><a href="https://jkokusai.co.jp/ski/lift/">上越國際票價</a></div></article>
+<article class="choice"><h2>想白天跨區，住一之瀨</h2>
+<p>長野縣志賀高原，家庭、鑽石和山之神合計 <em>8 條雪道、7 座纜車</em>。全山共通券涵蓋 18 個雪場、45 座纜車，部分區域需搭車接駁。</p>
+<p>一般週從週三滑到週六，能連滑四晚。一之瀨家庭的成人夜滑券另購 ¥3,000。</p>
+<div class="links"><a href="https://shigakogen.co.jp/snow-slope/">中央區雪場</a><a href="https://shigakogen-ski.or.jp/ticket/">全山共通券</a><a href="https://shigakogen.co.jp/lift-price/">夜滑票價</a></div></article>
+</section>
+<section id="night"><h2>哪幾天可以夜滑？</h2>
+<p>以 2027 年 1 月中至 2 月 27 日的一般週為例，略過日本假日、假日前夕與加開。時間均為日本當地時間。</p>
+<div class="days" id="pick" role="group" aria-label="選擇星期" hidden><button type="button" aria-pressed="true" aria-label="整週">整週</button><button type="button" aria-pressed="false" aria-label="星期一">一</button><button type="button" aria-pressed="false" aria-label="星期二">二</button><button type="button" aria-pressed="false" aria-label="星期三">三</button><button type="button" aria-pressed="false" aria-label="星期四">四</button><button type="button" aria-pressed="false" aria-label="星期五">五</button><button type="button" aria-pressed="false" aria-label="星期六">六</button><button type="button" aria-pressed="false" aria-label="星期日">日</button></div>
+<p id="result" aria-live="polite"></p>
+<div class="gridbox">
+<table class="week" aria-label="一般週夜滑營業日和時間">
+<thead><tr><th scope="col">雪場</th><th scope="col">一</th><th scope="col">二</th><th scope="col">三</th><th scope="col">四</th><th scope="col">五</th><th scope="col">六</th><th scope="col">日</th><th scope="col">夜滑時間</th></tr></thead>
+<tbody><tr><th scope="row"><a href="https://jkokusai.co.jp/ski/gelande_course/nighter/">上越國際</a><small>17:00–21:00</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>17:00–21:00</td></tr>
+<tr><th scope="row"><a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打丸山</a><small>16:00–20:00</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>16:00–20:00</td></tr>
+<tr><th scope="row"><a href="https://iwa-ppara.com/faq/">岩原</a><small>17:00–19:00¹</small></th><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>17:00–19:00¹</td></tr>
+<tr><th scope="row"><a href="https://shigakogen.co.jp/snow-slope/ichinose-family-ski/">一之瀨家庭</a><small>18:30–21:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td aria-label="無固定夜滑">–</td><td>18:30–21:00</td></tr>
+<tr><th scope="row"><a href="https://www.kandatsu.com/price/">神立</a><small>18:00–翌日 02:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td aria-label="無固定夜滑">–</td><td>18:00–翌日 02:00</td></tr>
+<tr><th scope="row"><a href="https://www.maiko-resort.com/winter/lift.html">舞子</a><small>15:30–週六 20:00<br>週日 19:00</small></th><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td aria-label="無固定夜滑">–</td><td class="on" aria-label="有固定夜滑">✓</td><td class="on" aria-label="有固定夜滑">✓</td><td>15:30–週六 20:00<br>週日 19:00</td></tr></tbody></table></div>
+<p class="note">✓ 固定夜滑　– 未排固定夜滑。點雪場名稱可看官網。¹ 岩原週六及部分指定日延長到 20:00。神立也有部分假日前夕營業。</p>
+<p class="rankline"><strong>三月要留意日期。</strong> 上越國際預定 12/19–3/22、岩原 12/19–3/27 每晚營業。石打丸山 12/26–2/27 每晚開放，三月改為週五、週六及日本假日前夕。石打丸山的「ハツカ石口」夜滑僅限週六，最晚到 2/27，平日建議走中央口。</p>
+<p class="rankline"><strong>志賀高原有跨年特例。</strong> 一之瀨家庭 12/24–3/21 以週三至週六為主，年末年初、1/10 及 3/21 另有安排，三月平日提早至 20:45 結束。平常換場也湊不滿每週七晚。熊之湯三月下旬需區分早朝與夜滑，訂房前請核對<a href="https://www.kumanoyu.co.jp/lift/">熊之湯當季日曆</a>和<a href="https://www.shigakogen-ski.or.jp/nighter/">全區夜滑日曆</a>。</p>
+</section>
+<section id="ride"><h2>從機場到雪場，多久能到？</h2>
+<p>以下按冬季大眾運輸估算，含一般轉車與候車時間，從機場車站算到雪場站牌或車站。入境、領雪具、入住及租借時間需另計。</p>
+<div class="gridbox travel"><table aria-label="四條大眾運輸路線與時間"><thead><tr><th>出發地與目的地</th><th>單程估時</th><th>主要轉乘</th></tr></thead><tbody>
+<tr><th scope="row">羽田 → 上越國際</th><td>2.5–3.5 小時</td><td>東京站搭上越新幹線，在越後湯澤轉 JR 上越線。</td></tr>
+<tr><th scope="row">羽田 → 一之瀨</th><td>4–5 小時</td><td>東京站搭北陸新幹線，在長野站東口轉急行巴士。</td></tr>
+<tr><th scope="row">中部 → 上越國際</th><td>4.5–5.5 小時</td><td>名鐵到名古屋，搭新幹線經東京、越後湯澤，再轉 JR 上越線。</td></tr>
+<tr><th scope="row">中部 → 一之瀨</th><td>6–7.5 小時</td><td>名鐵到名古屋，搭特急信濃號至長野，再轉急行巴士。</td></tr>
+</tbody></table></div>
+<p class="note">中部指名古屋中部國際機場（NGO）。前往一之瀨，長野站 14:30 的直達巴士若沒搭上，下一班 17:05 出發，預定 18:36 到雪場。攜帶雪具建議提早到站。</p>
+<div class="links"><a href="https://www.tokyo-haneda.com/access/train/index.html">羽田機場</a><a href="https://www.centrair.jp/access/train.html">中部機場</a><a href="https://www.nagadenbus.co.jp/express/winter/shigakogen/">長電冬季巴士</a><a href="https://jkokusai.co.jp/ski/access/">上越國際交通</a></div>
+</section>
+<section id="other"><h2>想換雪場，住哪裡方便？</h2>
+<ul class="routes">
+<li><strong>住上越國際，白天去岩原。</strong>免費接駁需在前一天 17:00 前預約。上越國際滑雪場前站 09:10 出發，09:44 到岩原中腹。回程末班 16:10 出發、16:44 到站，想留在岩原夜滑要另找回程。共通票按日選場。<a href="https://iwa-ppara.com/access/">查接駁與預約</a></li>
+<li><strong>住越後湯澤站附近，方便每天換場。</strong>從車站出發，<a href="https://www.kandatsu.com/access/">神立</a>約 7 分鐘、<a href="https://ishiuchi.or.jp/winter/access/">石打丸山</a>約 10 分鐘、<a href="https://www.maiko-resort.com/winter/access.html">舞子</a>約 20–30 分鐘。各場夜滑結束時間和回程車班不一定配合，尤其神立滑到凌晨要先安排交通。</li>
+<li><strong>想買三山共通券。</strong>石打丸山、GALA 湯澤與湯澤高原共 45 條雪道，成人網路預購一日 ¥9,300、二日 ¥17,500、三日 ¥24,500。本季 GALA 南區停開，往返湯澤高原要搭接駁車。石打丸山與 GALA 之間則需確認連絡纜車有無開放。<a href="https://www.yuzawasnowlink.com/winter/">查三山票價與連絡方式</a></li>
+<li><strong>其他一日選擇。</strong>到<a href="https://www.yuzawa-nakazato.com/winter/access/">湯澤中里</a>可搭 JR 到越後中里站，車程約 10 分鐘。往神樂三俣可搭巴士約 18 分鐘，往苗場雪場搭急行巴士約 37 分鐘。<a href="https://www.minamiechigo.co.jp/">查南越後交通巴士</a></li>
+</ul></section>
+<footer>資料整理於 2026 年 12 月 16 日，適用 2026–27 雪季。本文列出預定班表，積雪與強風可能影響營業。上越國際已公告因少雪延後開場，12 月 19 日後的實際開放情況請查<a href="https://jkokusai.co.jp/ski/news/">最新公告</a>。價格皆為日圓。</footer>
+</main>
+<script>
+const pick=document.getElementById('pick'), note=document.getElementById('result'), table=document.querySelector('.week');
+const buttons=Array.from(pick.querySelectorAll('button'));
+function setDay(i){
+  buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+  const found=[];
+  for(const row of table.rows){
+    Array.from(row.cells).forEach((c,k)=>c.classList.toggle('active',i>0&&k===i));
+    const hit=i>0&&row.cells[i].classList.contains('on');
+    row.classList.toggle('hit',hit);
+    if(hit) found.push(row.querySelector('a').textContent);
+  }
+  note.textContent=i ? '週'+buttons[i].textContent+'有 '+found.length+' 個選擇，包括'+found.join('、')+'。' : '一般週每天可滑的有上越國際、石打丸山和岩原。';
+}
+buttons.forEach((b,k)=>b.addEventListener('click',()=>setDay(k)));
+pick.hidden=false;setDay(0);
+</script>
+</body></html>

@@ -2,11 +2,11 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-OU7Jueu/VKfnEb1iXJDXu7KVHhcCQ8NsMVJpJ+94+rE='; script-src 'sha256-0HoDYtTgM/F3uS9B7UV1JE4uenMGwUVuNfIogobguec='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-ZwjAtatr1wQDXIQkPe09Xm4T8uee7y8e4a+n04kQ1Qo='; script-src 'sha256-pN5MGgbfzO/F5QeeIzzY0conXKpEhME+uMbLkFu/bfU='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<title>志賀高原 × 上越國際｜2026–27 雪場規模、冬季包車與夜滑指南</title>
+<title>志賀高原 × 上越國際｜2026–27 雪場、房價、冬季包車與夜滑指南</title>
 <style>
 :root{color-scheme:light;--navy:#102e46;--teal:#006963;--line:#cfdee4;--mist:#edf4f7;--gray:#476073;--sky:#97efe3}
 *{box-sizing:border-box}
@@ -300,6 +300,80 @@ details{break-inside:avoid}
 .nearby tr:target :is(th,td){box-shadow:none}
 }
 @media print{.carlist :is(th,td){font-size:9pt;padding:5px}.carlist small{font-size:8pt}.carcalc{display:none}}
+.staynav{margin:14px 0;gap:6px 20px;font-weight:650}
+.staybar{margin:14px 0 0;display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:.95rem;font-weight:650;color:#254961}
+.staybar select{font:inherit;background:white;color:var(--navy);border:1px solid #7b9daa;border-radius:7px;padding:6px 10px;min-height:42px;cursor:pointer}
+.staybar select:focus-visible{outline:3px solid #f88a43;outline-offset:3px}
+.ratechoice{display:flex;gap:4px}
+.ratechoice button{padding:5px 14px;font-size:.92rem}
+#rateUnit{margin-left:10px}
+.staystatus{margin:11px 0 8px;color:#075f59;font-weight:650;font-size:.95rem}
+.roomlist :is(th,td),.seasons :is(th,td){padding:12px 15px}
+.roomlist th:first-child{width:18%}
+.roomlist td:nth-child(2){color:#325169;font-size:.92rem;line-height:1.55}
+.roomlist tr>:nth-child(n+3){width:19%;text-align:center;font-weight:650;white-space:nowrap}
+.roomlist tbody td:last-child,.seasons tbody td:last-child{background:#e9f7f3;color:#075f59}
+.roomlist thead th:last-child,.seasons thead th:last-child{background:#d4ede7;color:#075f59}
+.roomlist th small{display:block;font-size:.83rem;font-weight:500;margin-top:4px}
+.roomlist tbody tr:hover,.seasons tbody tr:hover{background:#f6f9fc}
+.seasons :is(th,td){text-align:center}
+.seasons thead th:first-child{width:22%}
+.seasons a{font-weight:650;text-decoration-color:#7caba4}
+.seasons td:nth-child(2) a{color:#334e62}
+.staytip{border-left:3px solid var(--teal);margin-top:14px;padding:9px 14px;background:#e5f2f4}
+#stay details{margin-top:14px}
+#stay .sub{scroll-margin-top:15px}
+@media screen and (max-width:960px){
+.roomlist :is(th,td){padding:10px 8px;font-size:.91rem}
+.roomlist tbody th{width:19%}
+.roomlist td:nth-child(2){font-size:.88rem}
+.roomlist tr>:nth-child(n+3){width:20%}
+}
+@media screen and (max-width:760px){
+nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-width:350px;font-size:.96rem}
+.staynav{display:grid;grid-template-columns:auto auto;gap:8px 5px;font-size:clamp(.81rem,3.75vw,.96rem)}
+.staybar{gap:8px}
+#rateUnit{margin:0}
+.ratechoice button{padding:5px 10px}
+.roomlist thead{display:none}
+.roomlist :is(table,tbody){display:block}
+.roomlist tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.roomlist tr+tr{border-top:1px solid #b8cdd7}
+.roomlist tbody tr>:is(th,td):nth-child(n){width:auto;border:0}
+.roomlist tbody th,.roomlist td:nth-child(2){grid-column:1/-1;padding:10px 12px 0}
+.roomlist tbody th{font-size:1rem;display:flex;justify-content:space-between;align-items:baseline}
+.roomlist th small{margin:0}
+.roomlist td:nth-child(2){padding:4px 12px 10px}
+.roomlist tr>td:nth-child(n+3){font-size:clamp(.81rem,3.85vw,1rem);padding:7px 1px}
+.roomlist tr>td:nth-child(3){background:#f1f6f9}
+.roomlist td[data-label]:before{content:attr(data-label);display:block;font-size:.79rem;font-weight:500}
+.seasons :is(th,td){padding:10px 3px;font-size:clamp(.77rem,3.7vw,.96rem)}
+.seasons thead th:first-child{width:18%}
+.staystatus{font-size:.87rem}
+}
+@media screen and (max-width:420px){
+#stayControls .ratechoice{display:flex;width:100%}
+#stayControls button{flex:1}
+#vipControls{font-size:.87rem;gap:6px}
+#vipControls button{font-size:.84rem;padding:5px 7px}
+}
+@media print{
+#stay{break-before:page}
+#stay .staybar{display:none}
+.roomlist :is(th,td),.roomlist td:nth-child(2),.seasons :is(th,td){font-size:9pt;padding:6px}
+}
+#stay #groupRates{scroll-margin-top:15px}
+.agentrates tr>:nth-child(n+2){text-align:center;width:32%;font-weight:650}
+.agentrates td:nth-child(2){font-size:inherit;color:inherit}
+.agentrates :is(th,td){padding:8px 12px}
+@media screen and (max-width:760px){
+.agentrates tr :is(td,th){padding:6px 10px}
+.agentrates tr td:nth-child(2){grid-column:auto;padding:7px 1px;background:#f1f6f9;font-size:clamp(.81rem,3.85vw,1rem)}
+.agentrates tr th{padding:8px 10px}
+.agentrates tr td:last-child{background:#e9f7f3}
+#directGroup{width:100%}
+#directGroup button{flex:auto;font-size:clamp(.81rem,3.65vw,.94rem);padding:5px 3px}
+}
 </style>
 </head>
 <body id="top">
@@ -333,12 +407,12 @@ details{break-inside:avoid}
 <div class="flag">日本滑雪指南　2026 / 27</div>
 <h1>志賀高原 <i>×</i> 上越國際</h1>
 <p>從羽田或名古屋包車，雪天幾點到飯店？<br>比較雪道和交通，再選日期查連續七晚的夜滑。</p>
-<nav aria-label="章節"><a href="#size">雪場規模</a><a href="#night">七晚夜滑</a><a href="#ride">機場包車</a><a href="#price">雪票比較</a><a href="#other">飯店換場</a></nav>
+<nav aria-label="章節"><a href="#size">雪場規模</a><a href="#night">七晚夜滑</a><a href="#ride">機場包車</a><a href="#price">雪票比較</a><a href="#stay">房型房價</a><a href="#other">飯店換場</a></nav>
 </div></header><main>
 <section class="split" aria-label="住宿比較">
 <article class="choice"><h2>每晚都想滑，住上越國際</h2>
 <p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>。羽田包車遇持續降雪，預留  <a href="#ride">4 小時 30 分至 5 小時 30 分</a>。12/19–3/22 預定每天 17:00–21:00 開放長峰與飯店前兩處夜滑。</p>
-<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。想每天換雪場，可查從飯店出發的 <a href="#drive">9 場自駕時間</a>和<a href="#shuttles">接駁班次</a>，或改住越後湯澤站附近。</p></article>
+<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。住雪道旁可先看<a href="#stay">綠色廣場的房型與房價</a>，再查 <a href="#drive">9 場自駕時間</a>和<a href="#shuttles">接駁班次</a>，或改住越後湯澤站附近。</p></article>
 <article class="choice"><h2>白天想跨區，住一之瀨</h2>
 <p>長野縣志賀高原，一之瀨三場合計 <em>8 條雪道、7 座纜車</em>。羽田包車遇持續降雪，預留  <a href="#ride">6 小時 30 分至 7 小時 30 分</a>。買全山券可玩 18 個雪場，部分區域需搭接駁車。</p>
 <p>一之瀨家庭一般週三至週六夜滑，另購 ¥3,000。想連滑七晚，可選 <a href="#night">12/24–1/2 的跨年檔期</a>。</p></article>
@@ -482,7 +556,93 @@ details{break-inside:avoid}
 <p><b>下午才到</b><span>上越國際和岩原 13:00 起至夜滑結束 ¥4,500，只想滑晚上則 17:00 起 ¥1,500。志賀中央區四小時券 ¥6,400，夜滑另外買。石打丸山一日券按首刷起算 8.5 小時，11:00 刷進可用至 19:30。<a href="https://ishiuchi.or.jp/winter/ski/night-ski/">石打計時方式</a></span></p>
 <p><b>三山共通券</b><span><a href="https://www.yuzawasnowlink.com/winter/">Yuzawa Snow Link</a> 預定 12/24–3/22，官網標示三山共 45 條雪道。另有五日券網購 ¥38,500、現場 ¥42,500。GALA 南區本季停開，三山總數不代表當日可滑條數。</span></p>
 </div></section>
-<section id="other"><div class="over">05　湯澤周邊</div>
+<section id="stay">
+<div class="over">05　上越國際住宿　SKI IN / OUT</div>
+<h2>上越國際綠色廣場飯店</h2>
+<p><a href="https://jkokusai.co.jp/">Hotel Green Plaza Joetsu（ホテルグリーンプラザ上越）</a>就在飯店前雪道旁。雪道開放時，在館內換裝、領好雪具就能走到雪道，滑完可回飯店前收板。客房分布在三個館，仍要沿館內通道步行。</p>
+<div class="links staynav"><a href="#rooms">官網 11 種房型</a><a href="#groupRates">按人數算房價</a><a href="#seasons">兩季房價比較</a><a href="#skidoor">雪具、寄物與溫泉</a></div>
+<h3 class="sub" id="rooms">飯店直訂｜11 種房型與整房價</h3>
+<p>兩人各睡一張床可選<strong>雙床洋室</strong>，四至五人可比較<strong>和洋室</strong>，六至八人想同住一間可看<strong>樓中樓</strong>。以兩人一房、不指定日期查到 11 款。點房型名稱可看介紹或查房。</p>
+<div class="staybar" id="directControl" hidden><div class="ratechoice" id="directGroup" role="group" aria-label="直訂報價的入住日期"><button type="button" data-when="base" aria-pressed="true">不指定日期</button><button type="button" data-when="wed" aria-pressed="false">1/20 週三</button><button type="button" data-when="sat" aria-pressed="false">1/23 週六</button></div></div>
+<p class="staystatus" id="directStatus" role="status">2 位成人合計一晚，日圓起價。實際入住日可能更高。</p>
+<div class="gridbox roomlist" id="directQuote"><table aria-label="綠色廣場飯店直訂房型及兩位成人合計住宿一晚的價格" aria-describedby="directStatus">
+<thead><tr><th scope="col">房型及人數上限</th><th scope="col">面積與格局</th><th scope="col">一泊二食</th><th scope="col">一泊二食＋雪票</th></tr></thead>
+<tbody>
+<tr data-official="8"><th scope="row"><a href="https://jkokusai.co.jp/room/#03">雙床洋室</a><small>最多 3 人</small></th><td>約 19 m²，兩張床，第三人用沙發床。兩人入住時可能沒有沙發。</td><td data-label="一泊二食">¥35,600 起</td><td data-label="一泊二食＋雪票">¥39,600 起</td></tr>
+<tr data-official="6"><th scope="row"><a href="https://jkokusai.co.jp/room/#01">和洋室</a><small>最多 5 人</small></th><td>約 27 m²，兩張單人床和 6 畳榻榻米，可鋪三組日式床墊。</td><td data-label="一泊二食">¥37,600 起</td><td data-label="一泊二食＋雪票">¥41,600 起</td></tr>
+<tr data-official="7"><th scope="row"><a href="https://jkokusai.co.jp/room/#02">樓中樓</a><small>最多 8 人</small></th><td>約 41–66 m²，兩層。格局範例有兩張床、兩張沙發床及四組日式床墊。房內有樓梯。</td><td data-label="一泊二食">¥47,600 起</td><td data-label="一泊二食＋雪票">¥51,600 起</td></tr>
+<tr data-official="2"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新連通洋室</a><small>最多 4 人</small></th><td>面向雪道，有雪靴收納空間。限 1 間，整個房型共住 4 人。面積見下方說明。</td><td data-label="一泊二食">¥47,600 起</td><td data-label="一泊二食＋雪票">¥51,600 起</td></tr>
+<tr data-official="3"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新和洋室 A</a><small>最多 5 人</small></th><td>約 27 m²，兩張床和三組日式床墊，限 2 間。樂天標示為淋浴間。</td><td data-label="一泊二食">¥43,600 起</td><td data-label="一泊二食＋雪票">¥47,600 起</td></tr>
+<tr data-official="4"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新和洋室 B</a><small>最多 5 人</small></th><td>約 27 m²，兩張床和三組日式床墊，限 50 間。樂天標示為附浴室。</td><td data-label="一泊二食">¥41,600 起</td><td data-label="一泊二食＋雪票">¥45,600 起</td></tr>
+<tr data-official="5"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新樓中樓</a><small>最多 8 人</small></th><td>約 57 m²，挑高的兩層格局，二樓有榻榻米和室。</td><td data-label="一泊二食">¥51,600 起</td><td data-label="一泊二食＋雪票">¥55,600 起</td></tr>
+<tr data-official="1"><th scope="row"><a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;search_type=undated&amp;nights=1&amp;adults=2&amp;currency=JPY">本館豪華和洋室</a><small>最多 5 人</small></th><td>約 44 m²，兩張單人床、6 畳和室，可鋪三組日式床墊。</td><td data-label="一泊二食">¥57,600 起</td><td data-label="一泊二食＋雪票">¥61,600 起</td></tr>
+<tr data-official="0"><th scope="row"><a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;search_type=undated&amp;nights=1&amp;adults=2&amp;currency=JPY">本館豪華樓中樓</a><small>最多 8 人</small></th><td>約 57 m²，上下兩層，可容納兩個家庭或一組朋友。</td><td data-label="一泊二食">¥67,600 起</td><td data-label="一泊二食＋雪票">¥71,600 起</td></tr>
+<tr data-official="10"><th scope="row"><a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;search_type=undated&amp;nights=1&amp;adults=2&amp;currency=JPY">無景觀洋室</a><small>最多 3 人</small></th><td>約 19 m²，兩張床，第三人加床。窗外無景觀。</td><td data-label="一泊二食">—</td><td data-label="一泊二食＋雪票">¥33,000 起</td></tr>
+<tr data-official="9"><th scope="row"><a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;search_type=undated&amp;nights=1&amp;adults=2&amp;currency=JPY">無景觀和洋室</a><small>最多 5 人</small></th><td>約 27 m²，兩張單人床和三組日式床墊。窗外無景觀。</td><td data-label="一泊二食">—</td><td data-label="一泊二食＋雪票">¥37,000 起</td></tr>
+</tbody></table></div>
+<p class="note">2026/12/17 擷取官網一般價，含消費稅與服務費。前九款選標準自助餐，無景觀房只列一般自助餐（バイキング）含票方案。兩餐指晚餐與隔天早餐，雪票選住宿期間適用的方案。起價只比較表中方案，其他餐廳或促銷方案可能更便宜。</p>
+<p class="note">「—」表示本次查詢未列該方案價格。2027 年 1 月的兩筆範例是查價當天的紀錄，空房與售價仍會變動。</p>
+<p class="note">官網連通房的房型頁、清單和內文分別標示約 29、38、19 m²，建議訂前確認實際空間。翻新和洋室 A 的浴室標示也有差異，需要浴缸時請先確認。</p>
+<div class="links"><a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;search_type=undated&amp;nights=1&amp;adults=2&amp;currency=JPY">官網查房與訂房 ↗</a> <a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;checkin=2027%2F01%2F20&amp;checkout=2027%2F01%2F21&amp;adults=2&amp;room_count=1&amp;currency=JPY">1/20 直訂</a> <a href="https://book.jkokusai.co.jp/booking/result?code=019f83ee-4c90-7c5f-adef-c5b9401ae037&amp;type=room&amp;checkin=2027%2F01%2F23&amp;checkout=2027%2F01%2F24&amp;adults=2&amp;room_count=1&amp;currency=JPY">1/23 直訂</a> <a href="https://jkokusai.co.jp/room/">平面圖</a> <a href="https://jkokusai.co.jp/room/new-room/">翻新房實景</a></div>
+<details id="wings"><summary>房間在哪一館？查看面積、樓層與日文房型</summary>
+<ul class="routes">
+<li><strong>洋室（ツイン）</strong>　Connection 館 2–5 樓，18.64 m²。想就近到接駁上車處、雪具租借櫃台，可先看這款。</li>
+<li><strong>和洋室</strong>　Connection 館 2–6 樓 26.62 m²，本館 3 樓 28.94 或 43.87 m²，新館 1–4 樓 27.74 m²。日式床墊由住客自行鋪設。</li>
+<li><strong>樓中樓（メゾネットルーム）</strong>　Connection 館 8 樓 57.01 m²，本館 4 樓 44.26 或 66.36 m²，新館 4 樓 41.43 m²。</li>
+<li><strong>翻新房</strong>　訂房時找「コネクティングルーム」「リニューアル和洋室 A／B」「リニューアルメゾネット」。連通洋室的標示容量為整個房型 4 人。本館豪華房找「デラックス」，無景觀房找「眺望なし」。</li>
+</ul>
+<p class="note">全館客房禁菸，房內有 Wi-Fi。以上面積是官網列出的配置，同房型可能有不同格局。訂單未指定時，入住館別與面積依飯店分配。<a href="https://jkokusai.co.jp/faq/">住宿問答</a></p>
+</details>
+<h3 class="sub" id="groupRates">樂天旅遊｜按同房人數算預算</h3>
+<p>以下 7 款房型有分人數報價。選 1–8 位成人，可比較每人或整房的<strong>每晚價格區間</strong>。樂天和飯店直訂各有可售日期、方案及價格。</p>
+<div id="stayControls" class="staybar" hidden>
+<label for="adults">每房成人數</label>
+<select id="adults" aria-controls="stayRates"><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option><option value="5">5 人</option><option value="6">6 人</option><option value="7">7 人</option><option value="8">8 人</option></select>
+<div class="ratechoice" id="rateUnit" role="group" aria-label="報價方式"><button type="button" data-unit="person" aria-pressed="true">每人每晚</button><button type="button" data-unit="room" aria-pressed="false">整房每晚</button></div>
+</div>
+<p class="staystatus" id="estimate" role="status">2 位成人同房，每人每晚日圓價。共 7 種房型有報價。</p>
+<div id="stayRates" class="gridbox roomlist agentrates"><table aria-label="樂天旅遊標準自助餐一泊二食與加雪票價格" aria-describedby="estimate">
+<thead><tr><th scope="col">房型</th><th scope="col">一泊二食</th><th scope="col">一泊二食＋雪票</th></tr></thead>
+<tbody>
+<tr data-room="tw"><th scope="row"><a href="https://jkokusai.co.jp/room/#03">雙床洋室</a></th><td data-label="一泊二食">¥23,800–39,800</td><td data-label="一泊二食＋雪票">¥27,800–43,800</td></tr>
+<tr data-room="jp"><th scope="row"><a href="https://jkokusai.co.jp/room/#01">和洋室</a></th><td data-label="一泊二食">¥25,800–43,800</td><td data-label="一泊二食＋雪票">¥29,800–47,800</td></tr>
+<tr data-room="lo"><th scope="row"><a href="https://jkokusai.co.jp/room/#02">樓中樓</a></th><td data-label="一泊二食">¥30,800–48,800</td><td data-label="一泊二食＋雪票">¥34,800–52,800</td></tr>
+<tr data-room="co"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新連通洋室</a></th><td data-label="一泊二食">¥30,800–48,800</td><td data-label="一泊二食＋雪票">¥34,800–52,800</td></tr>
+<tr data-room="ja"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新和洋室 A</a></th><td data-label="一泊二食">¥28,800–46,800</td><td data-label="一泊二食＋雪票">¥32,800–50,800</td></tr>
+<tr data-room="jb"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新和洋室 B</a></th><td data-label="一泊二食">¥27,800–45,800</td><td data-label="一泊二食＋雪票">¥31,800–49,800</td></tr>
+<tr data-room="lr"><th scope="row"><a href="https://jkokusai.co.jp/room/new-room/">翻新樓中樓</a></th><td data-label="一泊二食">¥32,800–50,800</td><td data-label="一泊二食＋雪票">¥36,800–54,800</td></tr>
+</tbody></table></div>
+<p class="note">樂天旅遊 2026/12/19–2027/4/3 的標準自助餐方案，含消費稅、晚餐及隔天早餐。含票方案可從入住日滑到退房日營業結束，適用上越國際與岩原，開夜滑時也可用。兩欄均未含雪具、交通，現場另收費用依訂單。</p>
+<p class="note">2026/12/17 查價。區間涵蓋不同日期，空房與售價會變動。整房按同住成人數乘上每人價，兒童請在訂房頁按年齡查詢。未列該人數價格的房型不試算。</p>
+<div class="links"><a href="https://hotel.travel.rakuten.co.jp/PLAN/5410/6628773">樂天・一泊二食</a> <a href="https://hotel.travel.rakuten.co.jp/PLAN/5410/6628775">樂天・含雪票</a></div>
+<h3 id="seasons" class="sub">兩個雪季，同一款滑雪套裝差多少？</h3>
+<p>用 VIP Tour 的 <strong>06J-121M-H2</strong> 自行抵達方案比較，按月份列出有報價日期的最低與最高價。本季含一晚住宿、晚餐與早餐、上越國際與岩原共通雪票、雪具及雪衣。房型由旅行社安排，與上方樂天指定房型分開看。</p>
+<div class="staybar" id="vipControls" hidden><span>同行成人數</span><div class="ratechoice" role="group" id="vipGroup" aria-label="歷年套裝同房人數"><button type="button" data-party="2" aria-pressed="true">2 人</button><button type="button" data-party="3" aria-pressed="false">3 人</button><button type="button" data-party="4" aria-pressed="false">4–8 人</button></div></div>
+<p class="staystatus" id="vipStatus" role="status">2 人同行，每位成人住一晚的套裝價（日圓）。</p>
+<div class="gridbox seasons"><table aria-label="VIP Tour 兩個雪季按月比較" aria-describedby="vipStatus">
+<thead><tr><th scope="col">月份</th><th scope="col">2025–26 雪季</th><th scope="col">2026–27 雪季</th></tr></thead>
+<tbody>
+<tr><th scope="row">12 月</th><td data-month="vd25"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2025-12&amp;tourcode=06J-121M-H2">¥22,100–48,400</a></td><td data-month="vd26"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2026-12&amp;tourcode=06J-121M-H2">¥24,800–52,800</a></td></tr>
+<tr><th scope="row">1 月</th><td data-month="vj25"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2026-01&amp;tourcode=06J-121M-H2">¥19,900–48,400</a></td><td data-month="vj26"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2027-01&amp;tourcode=06J-121M-H2">¥22,500–52,800</a></td></tr>
+<tr><th scope="row">2 月</th><td data-month="vf25"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2026-02&amp;tourcode=06J-121M-H2">¥24,800–40,800</a></td><td data-month="vf26"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2027-02&amp;tourcode=06J-121M-H2">¥27,900–44,700</a></td></tr>
+<tr><th scope="row">3 月</th><td data-month="v25"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2026-03&amp;tourcode=06J-121M-H2">¥15,300–37,100</a></td><td data-month="v26"><a href="https://tour.vipliner.biz/reserve/?disp_ym=2027-03&amp;tourcode=06J-121M-H2">¥18,500–40,800</a></td></tr>
+</tbody></table></div>
+<p class="staytip" id="vipExample">以 1 月中下旬為例，上季週三 1/21 為 ¥22,100、週六 1/24 為 ¥37,000。本季週三 1/20 為 ¥24,800、週六 1/23 為 ¥40,800。</p>
+<p class="note">點價格可查原始月曆。上季涵蓋 2025/12/20–2026/3/30，本季涵蓋 2026/12/19–2027/3/30。上季月曆保留當時的價格，旅行社頁首顯示本季條款。上季無法核實 11 款房型各自的散客價，因此只比較同一款套裝。</p>
+<p class="note">本季 VIP 方案需先預約雪具及雪衣，在「七五三」領取，兩項各另收每天 ¥600 物損免責費。6–8 人可能分房。指定樓中樓，3–5 人每人每晚加 ¥3,000，6–8 人加 ¥1,000。雪票最後一天可用至 20:30，仍須配合當天營業時間。<a href="https://tour.vipliner.biz/reserve/?disp_ym=2027-01&amp;tourcode=06J-121M-H2">旅行社細則</a></p>
+<details><summary>網路上更低的房價適用誰？查看兩季會員價</summary>
+<p><a href="https://www.hgp.co.jp/egc/">Emerald Green Club</a> 與 <a href="https://www.hgp.co.jp/noc/">日本 Owners Club</a> 另有會員價表。以兩位成人同住洋室或和洋室為例，每人每晚一泊二食，<a href="https://www.hgp.co.jp/assets/pdf/home/2025_26_ski.pdf">2025–26 雪季</a> ¥9,800–16,000，<a href="https://www.hgp.co.jp/assets/pdf/home/2026_27_ski.pdf">2026–27 雪季</a> ¥10,200–17,000。兩季成人入湯稅另付 ¥120。請先確認會員資格，這些價格未納入一般旅客預算。</p>
+</details>
+<h3 class="sub" id="skidoor">從飯店到雪道，怎麼走？</h3>
+<div class="facts">
+<p><b>抵達飯店</b><span>開車先到住客停車場，滿位時可能改停共用停車場再搭接駁。Connection 館 1 樓和本館 2 樓都有櫃台。一般 15:00 入住、10:00 退房，部分洋室方案可到 11:00。冬季入住前、退房後可寄放行李。<a href="https://jkokusai.co.jp/access/">抵達與停車</a>　<a href="https://jkokusai.co.jp/faq/">行李寄放</a></span></p>
+<p><b>換裝與領雪具</b><span>Connection 館 1 樓有更衣室和住客租借處（07:30–21:00）。本館 1 樓也有更衣室及租借處（08:00–21:00）。使用飯店租借方案須先登記尺寸。飯店前另有兒童專用的 Kids Paradise。<a href="https://jkokusai.co.jp/wp-content/uploads/2026/11/map.jpg">冬季館內圖</a>　<a href="https://jkokusai.co.jp/ski/rental/">租借及尺寸登記</a></span></p>
+<p><b>滑回飯店</b><span>部分雪道或纜車停開時，先確認能否滑回飯店前。住客可到寄物櫃台領雪板櫃鑰匙，限放雪板至退房，雪靴帶回房間晾乾。櫃滿時詢問租借處。<a href="https://jkokusai.co.jp/ski/gelande/">當日雪況</a>　<a href="#night">查七晚夜滑</a></span></p>
+<p><b>滑完泡湯</b><span>本館 B1 的天然溫泉開放時段為 05:00–08:30、11:30–24:00。從 Connection 館也可走連通道前往 Mothers 棟二樓的「天地之湯」。<a href="https://jkokusai.co.jp/spa/">本館溫泉</a>　<a href="https://jkokusai.co.jp/facilities/">館內設施</a></span></p>
+</div>
+<p class="note">想在住宿期間換場，可查<a href="#drive">飯店到周邊 9 座雪場的自駕時間</a>或<a href="#shuttles">接駁與回程</a>。飯店電話（日本國內）025-782-1030。</p>
+</section>
+<section id="other"><div class="over">06　湯澤周邊</div>
 <h2 id="hotel">從上越國際綠色廣場飯店，怎麼去其他雪場？</h2>
 <p><a href="https://jkokusai.co.jp/access/">Hotel Green Plaza Joetsu（ホテルグリーンプラザ上越）</a>就在上越國際的飯店前雪道旁。從飯店開車出發，最近的<strong>舞子、石打丸山</strong>一般冬季約 15–20 分鐘。搭車則可先看<a href="#shuttles">飯店接駁與各場轉乘</a>。</p>
 <h3 id="drive" class="sub">自駕到周邊 9 座雪場要多久？</h3>
@@ -540,7 +700,7 @@ details{break-inside:avoid}
 <li><strong>石打丸山 ⇄ GALA ⇄ 湯澤高原</strong>石打與 GALA 間先查連絡纜車，停駛時可改接駁。GALA 與湯澤高原本季需搭接駁車。已買單場一日券可向指定窗口查詢加 ¥3,000 升級的條件。<a href="https://www.yuzawasnowlink.com/winter/">三山連絡與升級</a></li>
 <li><strong>越後湯澤站 ⇄ 神樂、苗場</strong>住車站旁可選平日 08:40 急行，08:58 到三俣，09:17 到苗場雪場、09:25 到苗場王子飯店。從飯店搭 09:00 接駁無法趕上這班。普通車停靠站不同，假日及年末年初另查。<a href="https://www.minamiechigo.co.jp/">南越後交通</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">平日 PDF</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/holiday/crystalR8-12-all-h.pdf">假日 PDF</a></li>
 </ul></section>
-<footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　資料核對於 2026 年 12 月 16 日。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
+<footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　雪場與交通核對於 2026/12/16，房型與房價核對於 2026/12/17。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
 </main>
 <script>
 const first=document.getElementById('start'),pick=document.getElementById('pick'),note=document.getElementById('result');
@@ -650,5 +810,61 @@ departure.addEventListener('input',updateDrives);
 document.getElementById('reset').addEventListener('click',()=>{departure.value='10:00';updateDrives()});
 document.getElementById('driveform').hidden=false;
 updateDrives();
+(() => {
+ const data={"rooms":{"tw":{"1":[28800,44800,32800,48800],"2":[23800,39800,27800,43800],"3":[22300,35800,26300,39800]},"jp":{"2":[25800,43800,29800,47800],"3":[23800,39800,27800,43800],"4":[22300,35800,26300,39800],"5":[22300,35800,26300,39800]},"lo":{"2":[30800,48800,34800,52800],"3":[26800,42800,30800,46800],"4":[24800,38300,28800,42300],"5":[24300,37800,28300,41800],"6":[24300,37800,28300,41800],"7":[24300,37800,28300,41800],"8":[24300,37800,28300,41800]},"co":{"2":[30800,48800,34800,52800],"3":[28800,44800,32800,48800],"4":[27300,40800,31300,44800]},"ja":{"2":[28800,46800,32800,50800],"3":[26800,42800,30800,46800],"4":[25300,38800,29300,42800],"5":[25300,38800,29300,42800]},"jb":{"2":[27800,45800,31800,49800],"3":[25800,41800,29800,45800],"4":[24300,37800,28300,41800],"5":[24300,37800,28300,41800]},"lr":{"2":[32800,50800,36800,54800],"3":[28800,44800,32800,48800],"4":[26800,40300,30800,44300],"5":[26300,39800,30300,43800],"6":[26300,39800,30300,43800],"7":[26300,39800,30300,43800],"8":[26300,39800,30300,43800]}},"months":{"vd25":{"2":[22100,48400],"3":[21200,46500],"4":[20100,43200]},"vd26":{"2":[24800,52800],"3":[23100,48800],"4":[21900,45400]},"vj25":{"2":[19900,48400],"3":[19000,46500],"4":[17900,43200]},"vj26":{"2":[22500,52800],"3":[20800,48800],"4":[19700,45400]},"vf25":{"2":[24800,40800],"3":[24000,39400],"4":[22900,36600]},"vf26":{"2":[27900,44700],"3":[26200,41900],"4":[25000,39100]},"v25":{"2":[15300,37100],"3":[15300,35700],"4":[15300,34000]},"v26":{"2":[18500,40800],"3":[18500,37900],"4":[18000,36200]},"wed25":{"2":[22100],"3":[21200],"4":[20100]},"wed26":{"2":[24800],"3":[23100],"4":[21900]},"sat25":{"2":[37000],"3":[35600],"4":[34000]},"sat26":{"2":[40800],"3":[37900],"4":[36200]}},"official":{"base":{"0":[67600,71600],"1":[57600,61600],"2":[47600,51600],"3":[43600,47600],"4":[41600,45600],"5":[51600,55600],"6":[37600,41600],"7":[47600,51600],"8":[35600,39600],"9":[null,37000],"10":[null,33000]},"wed":{"0":[null,null],"1":[null,null],"2":[null,null],"3":[null,null],"4":[50600,58600],"5":[60600,68600],"6":[46600,54600],"7":[56600,64600],"8":[null,null],"9":[null,51000],"10":[null,47000]},"sat":{"0":[null,null],"1":[null,null],"2":[null,null],"3":[null,null],"4":[null,null],"5":[null,null],"6":[null,null],"7":[74600,82600],"8":[58600,66600],"9":[null,69000],"10":[null,63000]}}};
+ const get=id=>document.getElementById(id);
+ const yen=n=>'¥'+n.toLocaleString('en-US');
+ const money=(pair,factor=1)=>yen(pair[0]*factor)+'–'+(pair[1]*factor).toLocaleString('en-US');
+ const unit=get('rateUnit'), guests=get('adults'), table=get('stayRates'), parties=get('vipGroup');
+ function showOfficial(){
+   const when=get('directGroup').querySelector('[aria-pressed=true]').dataset.when;
+   const quote=v=>v?yen(v)+(when==='base'?' 起':''):'—';
+   for(const tr of get('directQuote').querySelectorAll('[data-official]')){
+     const price=data.official[when][tr.dataset.official];
+     tr.cells[2].textContent=quote(price[0]);
+     tr.cells[3].textContent=quote(price[1]);
+   }
+   const prefix=when==='wed'?'2027/1/20 週三':'2027/1/23 週六';
+   get('directStatus').textContent=when==='base'?'2 位成人合計一晚，日圓起價。實際入住日可能更高。':prefix+'入住，2 位成人合計一晚。未列價的方案以「—」標示。';
+ }
+ function showRooms(){
+   const count=Number(guests.value);
+   const total=unit.querySelector('[aria-pressed=true]').dataset.unit==='room';
+   const factor=total?count:1;
+   let available=0;
+   for(const row of table.querySelectorAll('[data-room]')){
+     const band=data.rooms[row.dataset.room][count];
+     row.hidden=!band;
+     if(!band)continue;
+     available++;
+     row.cells[1].textContent=money(band,factor);
+     row.cells[2].textContent=money(band.slice(2),factor);
+   }
+   get('estimate').textContent=count+' 位成人同房，'+(total?'整房':'每人')+'每晚日圓價。共 '+available+' 種房型有報價。';
+ }
+ function showHistory(){
+   const selected=parties.querySelector('[aria-pressed=true]');
+   const n=selected.dataset.party;
+   for(const el of document.querySelectorAll('.seasons [data-month]')){
+     el.querySelector('a').textContent=money(data.months[el.dataset.month][n]);
+   }
+   get('vipStatus').textContent=selected.textContent+'同行，每位成人住一晚的套裝價（日圓）。';
+   const jan=key=>yen(data.months[key][n][0]);
+   get('vipExample').textContent='以 1 月中下旬為例，上季週三 1/21 為 '+jan('wed25')+'、週六 1/24 為 '+jan('sat25')+'。本季週三 1/20 為 '+jan('wed26')+'、週六 1/23 為 '+jan('sat26')+'。';
+ }
+ function chooseRate(group,show){
+   for(const btn of group.children)btn.addEventListener('click',()=>{
+     for(const peer of group.children)peer.setAttribute('aria-pressed',String(peer===btn));
+     show();
+   });
+ }
+ guests.addEventListener('change',showRooms);
+ chooseRate(unit,showRooms); chooseRate(parties,showHistory);
+ chooseRate(get('directGroup'),showOfficial);
+ showOfficial(); showRooms(); showHistory();
+ get('directControl').hidden=false;
+ get('stayControls').hidden=false;
+ get('vipControls').hidden=false;
+})();
 </script>
 </body></html>

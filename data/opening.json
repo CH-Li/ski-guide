@@ -1,1 +1,11 @@
-{"season":"2027/28","checks":{},"history":[]}
+{
+  "season": "2027/28",
+  "checks": {
+    "2026-12-17": {
+      "news": "ok",
+      "home": "ok",
+      "booking": "failed"
+    }
+  },
+  "history": []
+}

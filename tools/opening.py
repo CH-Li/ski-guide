@@ -6,6 +6,8 @@ import os
 from pathlib import Path
 import re
 import shutil
+import signal
+from time import sleep
 import subprocess
 import sys
 import tempfile
@@ -152,27 +154,78 @@ def official(source):
 
 
 def booking_text(stay=None):
-    # Public anonymous searches only. Never carry runner credentials into Chrome.
+    # Use a fresh anonymous profile. Wait for the booking widget using real time.
+    # Neither checkout credentials nor runner environment variables enter Chrome.
     chrome = shutil.which('google-chrome')
-    require(chrome)
+    driver = shutil.which('chromedriver')
+    require(chrome and driver)
     url = BOOK + '&type=room&adults=2&room_count=1&nights=1&currency=JPY&lang=ja'
     if stay:
         end = date.fromordinal(date.fromisoformat(stay).toordinal()+1)
         url += '&checkin='+stay.replace('-','%2F')+'&checkout='+end.isoformat().replace('-','%2F')
     else:
         url += '&search_type=undated'
-    with tempfile.TemporaryDirectory() as tmp:
-        proc = subprocess.run([chrome,'--headless','--disable-gpu','--disable-extensions',
-            '--disable-background-networking','--no-first-run','--lang=ja',
-            '--user-data-dir='+tmp,'--virtual-time-budget=16000','--timeout=22000',
-            '--dump-dom',url],cwd=tmp,env={'HOME':tmp,'PATH':'/usr/bin:/bin','LANG':'C.UTF-8'},
-            stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,timeout=38,check=True)
-        require(len(proc.stdout)<8000000)
-        return visible(proc.stdout.decode('utf-8'))
+
+    def call(path, body=None):
+        request = Request('http://127.0.0.1:9515'+path,
+                          data=None if body is None else json.dumps(body).encode(),
+                          headers={'Content-Type':'application/json'})
+        with build_opener(FixedURL()).open(request,timeout=25) as response:
+            return json.loads(response.read(3000000))['value']
+
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        with subprocess.Popen([driver,'--port=9515'],cwd=tmp,
+                              env={'HOME':tmp,'PATH':'/usr/bin:/bin','LANG':'C.UTF-8'},
+                              stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,
+                              stderr=subprocess.DEVNULL,start_new_session=True) as proc:
+            stage = 'startup'
+            try:
+                for _ in range(20):
+                    sleep(0.25)
+                    require(proc.poll() is None)
+                    try:
+                        if call('/status')['ready']:
+                            break
+                    except OSError:
+                        continue
+                stage = 'session'
+                options = {'binary':chrome,'args':['--headless','--disable-gpu','--disable-extensions',
+                           '--disable-background-networking','--no-first-run','--lang=ja',
+                           '--user-data-dir='+tmp+'/profile'],
+                           'prefs':{'intl.accept_languages':'ja,en'}}
+                caps = {'browserName':'chrome','goog:chromeOptions':options,'pageLoadStrategy':'eager',
+                        'timeouts':{'pageLoad':20000}}
+                sid = call('/session',{'capabilities':{'alwaysMatch':caps}})['sessionId']
+                path = '/session/'+sid
+                stage = 'load'
+                call(path+'/url',{'url':url})
+                stage = 'render'
+                script = """return [location.hostname, document.body?.innerText || '',
+                            document.querySelectorAll('iframe').length]"""
+                text = ''
+                for _ in range(12):
+                    sleep(1.5)
+                    host, body, frames = call(path+'/execute/sync',{'script':script,'args':[]})
+                    require(host=='book.jkokusai.co.jp')
+                    text = re.sub(r'[ \t\r\u200b]+','',unicodedata.normalize('NFKC',body))
+                    if re.search(r'プラン詳細|該当する|空室が|予約できません|予約する|件のプラン|プランを選択|販売期間外|プランが見つかりません',text):
+                        break
+                # Log only booleans; never emit page text, cookies or full URLs.
+                print('Booking markers: hotel=%s plan=%s frames=%s content=%s blocked=%s' % (
+                    bool(re.search(r'グリーンプラザ上越|GreenPlazaJoetsu',text,re.I)),
+                    bool(re.search(r'プラン|チェックイン|空室|宿泊|予約可能|検索条件',text)),
+                    bool(frames),len(text)>100,bool(re.search(r'captcha|accessdenied|forbidden|ロボット',text,re.I))))
+                return text
+            except Exception:
+                print('Booking stage:',stage)
+                raise
+            finally:
+                if proc.poll() is None:
+                    os.killpg(proc.pid,signal.SIGTERM)
 
 
 def booking_result(text, stay, today):
-    require('グリーンプラザ上越' in text or 'GreenPlazaJoetsu' in text)
+    require(re.search(r'グリーンプラザ上越|GreenPlazaJoetsu',text,re.I))
     require(re.search(r'プラン|チェックイン|空室|宿泊|予約可能|検索条件',text))
     if not stay:
         return announcements(text,'booking',today)

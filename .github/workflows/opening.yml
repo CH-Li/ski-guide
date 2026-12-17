@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/opening.yml', 'tools/opening.py', 'tools/test_opening.py']
+    paths: ['.github/workflows/opening.yml', 'tools/opening.py', 'tools/test_opening.py', 'tools/line_notify.py', 'tools/test_line_notify.py']
 permissions:
   contents: read
 concurrency:
@@ -52,3 +52,49 @@ jobs:
           jq -n --arg sha "$(git rev-parse "HEAD:$path")" --rawfile data "$path" \
             '{branch:"main",message:"Update public winter booking status",sha:$sha,content:($data|@base64)}' |
             gh api --method PUT "repos/CH-Li/ski-guide/contents/$path" --input - --silent
+
+  notice:
+    needs: [collect, publish]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    outputs:
+      text: ${{ steps.plan.outputs.text }}
+      day: ${{ steps.plan.outputs.day }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - run: python3 -I tools/test_line_notify.py
+      - id: plan
+        name: Compare validated public signals with the pre-run history
+        env:
+          SNAPSHOT: ${{ needs.collect.outputs.snapshot }}
+        run: python3 -I tools/line_notify.py prepare
+
+  line:
+    needs: notice
+    if: >-
+      github.event_name == 'schedule' && github.ref == 'refs/heads/main' &&
+      github.repository == 'CH-Li/ski-guide' && vars.LINE_NOTIFY_ENABLED == 'true' &&
+      needs.notice.outputs.text != ''
+    environment: line-notify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Deliver new booking information to the configured group
+        env:
+          LINE_NOTIFY_ENABLED: ${{ vars.LINE_NOTIFY_ENABLED }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_GROUP_ID: ${{ secrets.LINE_GROUP_ID }}
+          CHECK_DATE: ${{ needs.notice.outputs.day }}
+          NOTICE_JSON: ${{ needs.notice.outputs.text }}
+        run: python3 -I tools/line_notify.py send

@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-jWs21YM4/1jZ+rK6auHjg6Qgx7/UNq1SSmZDjWeZeco='; script-src 'sha256-RFn52jYDG6xWGCSJMX33roopm278Qha9srY2ShTcgns='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-jWs21YM4/1jZ+rK6auHjg6Qgx7/UNq1SSmZDjWeZeco='; script-src 'sha256-V0HiSNdIIlHgGmsZNXnSt3IBmmqBR4ae/UGNT8iT4I0='; img-src data:; base-uri 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/CH-Li/ski-guide/main/data/jalan.json https://ch-li.github.io/ski-guide/data/jalan.json">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
@@ -627,9 +627,7 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 </details>
 <h3 class="sub" id="jalan">Jalan｜逐日房價與空房</h3>
 <p><strong>雙床洋室，2 位成人住 1 晚</strong>，含標準自助晚餐與早餐，不含雪票。月曆列出兩人合計房價（日圓），點日期可看剩餘房量及加收入湯稅後的總額。</p>
-<template id="jalanData">{
-"2026-12-17":{"2026-12-19":[52600,"10+",240],"2026-12-20":[47600,"10+",240],"2026-12-21":[47600,"10+",240],"2026-12-22":[47600,"10+",240],"2026-12-23":[47600,"10+",240],"2026-12-24":[47600,"10+",240],"2026-12-25":[52600,"10+",240],"2026-12-26":[63600,"10+",240],"2026-12-27":"off","2026-12-28":"off","2026-12-29":"off","2026-12-30":"off","2026-12-31":"off","2027-01-01":[79600,"10+",240],"2027-01-02":[79600,"10+",240],"2027-01-03":[69600,"10+",240],"2027-01-04":[69600,"10+",240],"2027-01-05":[52600,"10+",240],"2027-01-06":[47600,"10+",240],"2027-01-07":[47600,"10+",240],"2027-01-08":[47600,"10+",240],"2027-01-09":"off","2027-01-10":"off","2027-01-11":"full","2027-01-12":"full","2027-01-13":"full","2027-01-14":"full","2027-01-15":"full","2027-01-16":"full","2027-01-17":"full","2027-01-18":"full","2027-01-19":"full","2027-01-20":"full","2027-01-21":"full","2027-01-22":[47600,"10+",240],"2027-01-23":[63600,"10+",240],"2027-01-24":[47600,"10+",240],"2027-01-25":"full","2027-01-26":"full","2027-01-27":"full","2027-01-28":"full","2027-01-29":[47600,"10+",240],"2027-01-30":[63600,"10+",240],"2027-01-31":"full"}
-}</template>
+<p class="note" id="jalanLoading" role="status">正在載入房價紀錄…</p>
 <div id="jalanView" hidden>
 <div class="staybar"><label for="jalanMonth">入住月份</label><select id="jalanMonth"></select>
 <label for="jalanCheck">查價日</label><select id="jalanCheck"></select></div>
@@ -752,7 +750,7 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 <li><strong>石打丸山 ⇄ GALA ⇄ 湯澤高原</strong>石打與 GALA 間先查連絡纜車，停駛時可改接駁。GALA 與湯澤高原本季需搭接駁車。已買單場一日券可向指定窗口查詢加 ¥3,000 升級的條件。<a href="https://www.yuzawasnowlink.com/winter/">三山連絡與升級</a></li>
 <li><strong>越後湯澤站 ⇄ 神樂、苗場</strong>住車站旁可選平日 08:40 急行，08:58 到三俣，09:17 到苗場雪場、09:25 到苗場王子飯店。從飯店搭 09:00 接駁無法趕上這班。普通車停靠站不同，假日及年末年初另查。<a href="https://www.minamiechigo.co.jp/">南越後交通</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/weekday/crystalR8-12-all-w.pdf">平日 PDF</a>　<a href="https://www.minamiechigo.co.jp/pdf/muikamachi/jikoku/holiday/crystalR8-12-all-h.pdf">假日 PDF</a></li>
 </ul></section>
-<footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　雪場與交通核對於 2026/12/16，房型與房價核對於 2026/12/17。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
+<footer><a class="top" href="#top">回頁首 ↑</a><b>2026–27 雪季</b>　雪場與交通核對於 2026/12/16，直訂與套裝價格核對於 2026/12/17。Jalan 逐日房價另標查價日。<br>雪場、雪票與班次以連結中的營運方及觀光單位公告為準。七晚查詢顯示預定日期，不會自動更新雪況。價格為日圓，時間為日本當地時間。</footer>
 </main>
 <script>
 const first=document.getElementById('start'),pick=document.getElementById('pick'),note=document.getElementById('result');
@@ -918,9 +916,38 @@ updateDrives();
  get('stayControls').hidden=false;
  get('vipControls').hidden=false;
 })();
-;(()=>{
+;(async()=>{
  const el=id=>document.getElementById('jalan'+id);
- const data=JSON.parse(el('Data').content.textContent);
+ const raw='https://raw.githubusercontent.com/CH-Li/ski-guide/main/data/jalan.json';
+ const source='https://ch-li.github.io/ski-guide/data/jalan.json';
+ const validDate=s=>/^20\d\d-\d\d-\d\d$/.test(s)&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
+ const validQuote=q=>q==='full'||q==='off'||(Array.isArray(q)&&q.length===3&&
+   Number.isInteger(q[0])&&q[0]>=10000&&q[0]<=200000&&['1','2','3','4-9','10+'].includes(q[1])&&q[2]===240);
+ function valid(d){
+   return d && d['2026-12-17'] && Object.entries(d).every(([key,rows])=>
+     validDate(key)&&key>='2026-12-17'&&key<'2027-04-04'&&rows&&Object.keys(rows).length>0&&Object.keys(rows).length<=62&&
+     Object.entries(rows).every(([day,q])=>validDate(day)&&day>=key&&day>='2026-12-19'&&day<'2027-04-04'&&validQuote(q)));
+ }
+ async function load(url){
+   const ctrl=new AbortController(), timer=setTimeout(()=>ctrl.abort(),9000);
+   try{
+     const res=await fetch(url,{signal:ctrl.signal,cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+     if(!res.ok)throw Error();
+     const data=await res.json();
+     if(!valid(data))throw Error();
+     return data;
+   }finally{clearTimeout(timer)}
+ }
+ let data, backup=false;
+ try{data=await load(raw)}
+ catch{
+   backup=true;
+   try{data=await load(source)}
+   catch{
+     el('Loading').textContent='目前無法載入房況，請直接到下方 Jalan 連結查詢。';
+     return;
+   }
+ }
  const checks=Object.keys(data).sort().reverse();
  const check=el('Check'), month=el('Month'), grid=el('Grid');
  const dateLabel=day=>day.replaceAll('-','/');
@@ -1001,6 +1028,9 @@ updateDrives();
  check.addEventListener('change',refreshMonths);
  month.addEventListener('change',render);
  refreshMonths();
+ const latest=checks[0];
+ const stale=Date.now()>Date.parse(latest+'T00:00:00+08:00')+48*3600000;
+ el('Loading').textContent=(backup?'目前顯示備份，可能有延遲。':stale?'資料尚未更新，請至訂房頁確認。':'')+'最後查價 '+dateLabel(latest)+'（台灣時間）。';
  el('View').hidden=false;
 })();
 </script>

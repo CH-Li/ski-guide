@@ -1,0 +1,54 @@
+name: Build ski guide rates
+on:
+  schedule:
+    - cron: '15 1 * * *' # 09:15 Asia/Taipei
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/jalan.yml', 'tools/rates.py']
+permissions:
+  contents: read
+concurrency:
+  group: jalan-public-rates
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'CH-Li/ski-guide' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      snapshot: ${{ steps.rates.outputs.snapshot }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -I tools/test_rates.py
+      - id: rates
+        run: python3 -I tools/rates.py collect
+  publish:
+    needs: collect
+    if: needs.collect.outputs.snapshot != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Revalidate snapshot and preserve history
+        env:
+          SNAPSHOT: ${{ needs.collect.outputs.snapshot }}
+        run: python3 -I tools/rates.py merge
+      - name: Update only the public JSON file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          path=data/jalan.json
+          git diff --quiet -- "$path" && exit 0
+          test "$(git diff --name-only)" = "$path"
+          test "$(gh api repos/CH-Li/ski-guide/commits/main --jq '.sha')" = "$GITHUB_SHA"
+          jq -n --arg sha "$(git rev-parse "HEAD:$path")" --rawfile data "$path" \
+            '{branch:"main",message:"Refresh public ski guide availability",sha:$sha,content:($data|@base64)}' |
+            gh api --method PUT "repos/CH-Li/ski-guide/contents/$path" --input - --silent

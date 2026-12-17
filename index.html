@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-ZwjAtatr1wQDXIQkPe09Xm4T8uee7y8e4a+n04kQ1Qo='; script-src 'sha256-pN5MGgbfzO/F5QeeIzzY0conXKpEhME+uMbLkFu/bfU='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-jWs21YM4/1jZ+rK6auHjg6Qgx7/UNq1SSmZDjWeZeco='; script-src 'sha256-RFn52jYDG6xWGCSJMX33roopm278Qha9srY2ShTcgns='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
@@ -374,6 +374,38 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 #directGroup{width:100%}
 #directGroup button{flex:auto;font-size:clamp(.81rem,3.65vw,.94rem);padding:5px 3px}
 }
+.jlayout{display:grid;grid-template-columns:minmax(0,2fr) minmax(265px,1fr);gap:18px;align-items:start}
+.jcalendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.jcalendar>span{font-size:.9rem;font-weight:650;color:var(--gray)}
+.jcalendar>span:nth-child(n+6){color:#a14515}
+.jcalendar>i{color:#63798b;font-style:normal;font-size:.88rem;padding-top:6px}
+.jcalendar button{padding:5px 0 7px;min-width:0;line-height:1.4;font-size:.9rem;white-space:nowrap}
+.jcalendar b{display:block;font-size:1rem}
+.jcalendar .jopen{background:#e0f5ef;border-color:#b8dfd6;color:#055d54}
+.jcalendar .jfull{background:#fff4e9;border-color:#edcfb7;color:#924214}
+.jcalendar .joff{color:var(--gray)}
+.jcalendar button:hover{border-color:var(--teal)}
+.jcalendar button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}
+.jpanel{background:white;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:4px 4px 12px 12px;padding:16px 18px}
+#jalanDetail>*{display:block}
+#jalanTotal{font-size:1.66rem;line-height:1.4;color:var(--teal);margin:6px 0}
+#jalanCost,#jalanRooms,#jalanHistory{font-size:.91rem;color:var(--gray)}
+#jalanLog{padding:0;border:0;border-top:1px solid var(--line);border-radius:0}
+#jalanLog summary{font-size:.94rem;padding:10px 0 0}
+#jalanHistory{list-style:none;padding:0;margin:8px 0 0;max-height:13em;overflow:auto}
+#jalanHistory li{border-bottom:1px solid var(--line);padding:5px 0}
+@media(max-width:900px){.jlayout{grid-template-columns:1fr;gap:12px}}
+@media(max-width:600px){
+#jalanView .staybar{display:grid;grid-template-columns:auto 1fr auto 1fr;font-size:.88rem;gap:5px}
+#jalanView select{padding:4px;min-width:0;font-size:.88rem}
+.jcalendar{gap:3px}
+.jcalendar button{font-size:clamp(.68rem,3.1vw,.9rem);min-height:52px}
+.jcalendar b{font-size:.89rem}
+.jpanel{padding:12px 14px}
+#jalanTotal{font-size:1.38rem;margin:3px 0}
+}
+@media(max-width:385px){#jalanView .staybar{grid-template-columns:auto 1fr}}
+@media print{.jlayout{break-inside:avoid}.jcalendar button,.jcalendar b{font-size:8.5pt}.jcalendar{gap:2px}#jalanLog{display:none}}
 </style>
 </head>
 <body id="top">
@@ -412,7 +444,7 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 <section class="split" aria-label="住宿比較">
 <article class="choice"><h2>每晚都想滑，住上越國際</h2>
 <p>新潟縣南魚沼市，<em>4 區、22 條雪道</em>。羽田包車遇持續降雪，預留  <a href="#ride">4 小時 30 分至 5 小時 30 分</a>。12/19–3/22 預定每天 17:00–21:00 開放長峰與飯店前兩處夜滑。</p>
-<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。住雪道旁可先看<a href="#stay">綠色廣場的房型與房價</a>，再查 <a href="#drive">9 場自駕時間</a>和<a href="#shuttles">接駁班次</a>，或改住越後湯澤站附近。</p></article>
+<p>成人一日券 ¥5,500，加 ¥300 就能滑到晚上。住雪道旁可先看<a href="#stay">綠色廣場的房型與房價</a>、<a href="#jalan">逐日空房</a>，再查 <a href="#drive">9 場自駕時間</a>和<a href="#shuttles">接駁班次</a>，或改住越後湯澤站附近。</p></article>
 <article class="choice"><h2>白天想跨區，住一之瀨</h2>
 <p>長野縣志賀高原，一之瀨三場合計 <em>8 條雪道、7 座纜車</em>。羽田包車遇持續降雪，預留  <a href="#ride">6 小時 30 分至 7 小時 30 分</a>。買全山券可玩 18 個雪場，部分區域需搭接駁車。</p>
 <p>一之瀨家庭一般週三至週六夜滑，另購 ¥3,000。想連滑七晚，可選 <a href="#night">12/24–1/2 的跨年檔期</a>。</p></article>
@@ -560,7 +592,7 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 <div class="over">05　上越國際住宿　SKI IN / OUT</div>
 <h2>上越國際綠色廣場飯店</h2>
 <p><a href="https://jkokusai.co.jp/">Hotel Green Plaza Joetsu（ホテルグリーンプラザ上越）</a>就在飯店前雪道旁。雪道開放時，在館內換裝、領好雪具就能走到雪道，滑完可回飯店前收板。客房分布在三個館，仍要沿館內通道步行。</p>
-<div class="links staynav"><a href="#rooms">官網 11 種房型</a><a href="#groupRates">按人數算房價</a><a href="#seasons">兩季房價比較</a><a href="#skidoor">雪具、寄物與溫泉</a></div>
+<div class="links staynav"><a href="#rooms">官網 11 種房型</a><a href="#jalan">逐日空房與房價</a><a href="#groupRates">按人數算房價</a><a href="#seasons">兩季房價比較</a><a href="#skidoor">雪具、寄物與溫泉</a></div>
 <h3 class="sub" id="rooms">飯店直訂｜11 種房型與整房價</h3>
 <p>兩人各睡一張床可選<strong>雙床洋室</strong>，四至五人可比較<strong>和洋室</strong>，六至八人想同住一間可看<strong>樓中樓</strong>。以兩人一房、不指定日期查到 11 款。點房型名稱可看介紹或查房。</p>
 <div class="staybar" id="directControl" hidden><div class="ratechoice" id="directGroup" role="group" aria-label="直訂報價的入住日期"><button type="button" data-when="base" aria-pressed="true">不指定日期</button><button type="button" data-when="wed" aria-pressed="false">1/20 週三</button><button type="button" data-when="sat" aria-pressed="false">1/23 週六</button></div></div>
@@ -593,6 +625,26 @@ nav{display:grid;grid-template-columns:repeat(3,max-content);gap:9px 15px;max-wi
 </ul>
 <p class="note">全館客房禁菸，房內有 Wi-Fi。以上面積是官網列出的配置，同房型可能有不同格局。訂單未指定時，入住館別與面積依飯店分配。<a href="https://jkokusai.co.jp/faq/">住宿問答</a></p>
 </details>
+<h3 class="sub" id="jalan">Jalan｜逐日房價與空房</h3>
+<p><strong>雙床洋室，2 位成人住 1 晚</strong>，含標準自助晚餐與早餐，不含雪票。月曆列出兩人合計房價（日圓），點日期可看剩餘房量及加收入湯稅後的總額。</p>
+<template id="jalanData">{
+"2026-12-17":{"2026-12-19":[52600,"10+",240],"2026-12-20":[47600,"10+",240],"2026-12-21":[47600,"10+",240],"2026-12-22":[47600,"10+",240],"2026-12-23":[47600,"10+",240],"2026-12-24":[47600,"10+",240],"2026-12-25":[52600,"10+",240],"2026-12-26":[63600,"10+",240],"2026-12-27":"off","2026-12-28":"off","2026-12-29":"off","2026-12-30":"off","2026-12-31":"off","2027-01-01":[79600,"10+",240],"2027-01-02":[79600,"10+",240],"2027-01-03":[69600,"10+",240],"2027-01-04":[69600,"10+",240],"2027-01-05":[52600,"10+",240],"2027-01-06":[47600,"10+",240],"2027-01-07":[47600,"10+",240],"2027-01-08":[47600,"10+",240],"2027-01-09":"off","2027-01-10":"off","2027-01-11":"full","2027-01-12":"full","2027-01-13":"full","2027-01-14":"full","2027-01-15":"full","2027-01-16":"full","2027-01-17":"full","2027-01-18":"full","2027-01-19":"full","2027-01-20":"full","2027-01-21":"full","2027-01-22":[47600,"10+",240],"2027-01-23":[63600,"10+",240],"2027-01-24":[47600,"10+",240],"2027-01-25":"full","2027-01-26":"full","2027-01-27":"full","2027-01-28":"full","2027-01-29":[47600,"10+",240],"2027-01-30":[63600,"10+",240],"2027-01-31":"full"}
+}</template>
+<div id="jalanView" hidden>
+<div class="staybar"><label for="jalanMonth">入住月份</label><select id="jalanMonth"></select>
+<label for="jalanCheck">查價日</label><select id="jalanCheck"></select></div>
+<p class="staystatus" id="jalanSummary" role="status"></p>
+<div class="jlayout">
+<div class="jcalendar" role="group" aria-label="入住日及兩人房價" id="jalanGrid"></div>
+<div class="jpanel">
+<div role="status" id="jalanDetail"><strong id="jalanDate"></strong><b id="jalanTotal"></b><span id="jalanCost"></span><span id="jalanRooms"></span></div>
+<details id="jalanLog"><summary>這一晚的查價紀錄</summary><ol id="jalanHistory"></ol></details>
+</div>
+</div>
+</div>
+<noscript><p class="note">請開啟 JavaScript 查看逐日紀錄，或直接到 Jalan 查房。</p></noscript>
+<p class="note">查價日採台灣日期。房價含消費稅與服務費，入湯稅另計。「滿房」只限此方案，「未供房」表示當天未提供此方案，灰色日期沒有查價紀錄。實際空房與金額以訂房頁為準。</p>
+<div class="links"><a href="https://www.jalan.net/uw/uwp3200/uww3201init.do?adultNum=2&amp;ccnt=pc-plan-sort-378210-04511832-25-0122648-7-detail-button&amp;dateUndecided=1&amp;distCd=01&amp;groupBookingFlg=&amp;planCd=04511832&amp;planListNumPlan=36_24_6&amp;roomCount=1&amp;roomCrack=200000&amp;roomTypeCd=0122648&amp;screenId=UWW3101&amp;smlCd=171305&amp;stayCount=1&amp;stayDay=&amp;stayMonth=&amp;stayYear=&amp;yadNo=378210">Jalan 雙床洋室方案 ↗</a><a href="https://www.jalan.net/yad378210/plan/">比較其他方案</a><a href="https://jkokusai.co.jp/news/">2027–28 雪季開賣消息請查飯店公告</a></div>
 <h3 class="sub" id="groupRates">樂天旅遊｜按同房人數算預算</h3>
 <p>以下 7 款房型有分人數報價。選 1–8 位成人，可比較每人或整房的<strong>每晚價格區間</strong>。樂天和飯店直訂各有可售日期、方案及價格。</p>
 <div id="stayControls" class="staybar" hidden>
@@ -865,6 +917,91 @@ updateDrives();
  get('directControl').hidden=false;
  get('stayControls').hidden=false;
  get('vipControls').hidden=false;
+})();
+;(()=>{
+ const el=id=>document.getElementById('jalan'+id);
+ const data=JSON.parse(el('Data').content.textContent);
+ const checks=Object.keys(data).sort().reverse();
+ const check=el('Check'), month=el('Month'), grid=el('Grid');
+ const dateLabel=day=>day.replaceAll('-','/');
+ const num=n=>n.toLocaleString('en-US');
+ const yen=n=>'¥'+num(n);
+ const status=q=>q==='off'?'未供房':'滿房';
+ const rooms={'10+':'10 間以上','4-9':'4–9 間','1':'1 間','2':'2 間','3':'3 間'};
+ const weekdays='一二三四五六日';
+ const weekday=day=>(new Date(day+'T00:00:00Z').getUTCDay()+6)%7;
+ let selected='';
+ function selectDay(day){
+   selected=day;
+   for(const b of grid.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.day===day));
+   const quote=data[check.value][day], open=Array.isArray(quote);
+   el('Date').textContent=dateLabel(day)+' 週'+weekdays[weekday(day)]+' 入住';
+   el('Total').textContent=open?'合計 '+yen(quote[0]+quote[2]):status(quote);
+   el('Cost').textContent=open?'房價 '+yen(quote[0])+' ＋ 入湯稅 '+yen(quote[2]):
+     (quote==='off'?'這天未提供此方案。':'查價當時，此方案已售完。');
+   el('Rooms').textContent=open?'查價時剩餘 '+rooms[quote[1]]:'可查詢其他房型或飯店直訂。';
+   const history=el('History');
+   history.replaceChildren();
+   for(const stamp of checks){
+     const q=data[stamp][day];
+     if(!q || stamp>check.value) continue;
+     const item=document.createElement('li');
+     item.textContent=dateLabel(stamp)+'　'+(Array.isArray(q)?yen(q[0])+' · '+rooms[q[1]]:status(q));
+     history.append(item);
+   }
+   el('Log').querySelector('summary').textContent='歷次房價與房況（'+history.childElementCount+' 筆）';
+ }
+ function render(){
+   const snapshot=data[check.value], ym=month.value;
+   const dates=Object.keys(snapshot).filter(day=>day.startsWith(ym+'-')).sort();
+   const available=dates.filter(day=>Array.isArray(snapshot[day]));
+   const rates=available.map(day=>snapshot[day][0]);
+   const low=Math.min(...rates), high=Math.max(...rates);
+   const range=rates.length?'，房價 '+yen(low)+(low===high?'':'–'+num(high)):'';
+   el('Summary').textContent=dateLabel(ym)+' 查到 '+dates.length+' 晚，'+available.length+' 晚有房'+range+'。';
+   grid.replaceChildren();
+   for(const label of weekdays){
+     const span=document.createElement('span');
+     span.textContent=label;
+     grid.append(span);
+   }
+   const [year,m]=ym.split('-').map(Number);
+   const offset=weekday(ym+'-01'), count=new Date(Date.UTC(year,m,0)).getUTCDate();
+   for(let i=0;i<offset;i++) grid.append(document.createElement('i'));
+   for(let d=1;d<=count;d++){
+     const day=ym+'-'+String(d).padStart(2,'0'), q=snapshot[day];
+     if(!q){
+       const blank=document.createElement('i');
+       blank.textContent=d;
+       blank.setAttribute('aria-label',dateLabel(day)+' 無紀錄');
+       grid.append(blank);
+       continue;
+     }
+     const b=document.createElement('button'), price=document.createElement('b');
+     const open=Array.isArray(q);
+     b.type='button';
+     b.dataset.day=day;
+     b.className=open?'jopen':'j'+q;
+     b.setAttribute('aria-label',dateLabel(day)+(open?' 房價 '+num(q[0])+' 日圓，剩餘 '+rooms[q[1]]:' '+status(q)));
+     price.textContent=open?num(q[0]):status(q);
+     b.append(String(d),price);
+     b.addEventListener('click',()=>selectDay(day));
+     grid.append(b);
+   }
+   selectDay(dates.includes(selected)?selected:available[0]||dates[0]);
+ }
+ function refreshMonths(){
+   const old=month.value;
+   const months=[...new Set(Object.keys(data[check.value]).map(day=>day.slice(0,7)))].sort();
+   month.replaceChildren(...months.map(ym=>new Option(dateLabel(ym),ym)));
+   if(months.includes(old)) month.value=old;
+   render();
+ }
+ check.replaceChildren(...checks.map(day=>new Option(dateLabel(day),day)));
+ check.addEventListener('change',refreshMonths);
+ month.addEventListener('change',render);
+ refreshMonths();
+ el('View').hidden=false;
 })();
 </script>
 </body></html>

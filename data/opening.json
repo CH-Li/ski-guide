@@ -75,6 +75,11 @@
       "news": "ok",
       "home": "ok",
       "booking": "ok"
+    },
+    "2027-01-01": {
+      "news": "ok",
+      "home": "ok",
+      "booking": "ok"
     }
   },
   "history": []
